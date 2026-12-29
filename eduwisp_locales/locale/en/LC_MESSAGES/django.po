@@ -110,24 +110,23 @@ msgid "Cognome"
 msgstr "Surname"
 
 #: eduwisp_family/registrazione_web.py
-#: eduwisp_portal/templates/eduwisp_portal/accedi.html
-msgid "Nome utente"
-msgstr "Username"
+#: eduwisp_family/templates/eduwisp_family/pannello/accedi.html
+msgid "Nome utente o email"
+msgstr "Username or email"
 
 #: eduwisp_family/registrazione_web.py
-msgid "Da 3 a 30 caratteri: lettere, cifre, punto, trattino."
-msgstr "3 to 30 characters: letters, digits, dot, hyphen."
-
-#: eduwisp_family/registrazione_web.py
-msgid "Nome utente: da 3 a 30 caratteri tra lettere, cifre, . _ -"
-msgstr "Username: 3 to 30 characters among letters, digits, . _ -"
+msgid ""
+"Il nome con cui accederai: da 3 a 30 caratteri tra lettere, cifre, punto e "
+"trattino, oppure il tuo indirizzo email."
+msgstr ""
+"The name you will sign in with: 3 to 30 characters among letters, digits, "
+"dot and hyphen, or your email address."
 
 #: eduwisp_family/registrazione_web.py
 msgid "Data di nascita"
 msgstr "Date of birth"
 
 #: eduwisp_family/registrazione_web.py
-#| msgid "Luogo fuori scala."
 msgid "Luogo di nascita"
 msgstr "Place of birth"
 
@@ -136,7 +135,6 @@ msgid "Comune, o Stato se sei nato all'estero."
 msgstr "Town, or country if you were born abroad."
 
 #: eduwisp_family/registrazione_web.py
-#| msgid "Codice di verifica"
 msgid "Codice fiscale"
 msgstr "Italian tax code (codice fiscale)"
 
@@ -167,7 +165,14 @@ msgid "Lascia vuoto questo campo"
 msgstr "Leave this field empty"
 
 #: eduwisp_family/registrazione_web.py
-#| msgid "Data di nascita non valida (AAAA-MM-GG)."
+msgid "Se usi un indirizzo email come nome utente, scrivilo per intero."
+msgstr "If you use an email address as your username, write it in full."
+
+#: eduwisp_family/registrazione_web.py
+msgid "Nome utente: da 3 a 30 caratteri tra lettere, cifre, . _ -"
+msgstr "Username: 3 to 30 characters among letters, digits, . _ -"
+
+#: eduwisp_family/registrazione_web.py
 msgid "Data di nascita non valida."
 msgstr "Invalid date of birth."
 
@@ -1002,10 +1007,6 @@ msgstr ""
 msgid "Accedi"
 msgstr "Sign in"
 
-#: eduwisp_family/templates/eduwisp_family/pannello/accedi.html
-msgid "Nome utente o email"
-msgstr "Username or email"
-
 #: eduwisp_family/templates/eduwisp_family/pannello/base.html
 #: eduwisp_portal/templates/eduwisp_portal/albero/base.html
 msgid "Vai al contenuto"
@@ -1089,9 +1090,6 @@ msgid "Serve questa dichiarazione per registrarti."
 msgstr "This declaration is required to sign up."
 
 #: eduwisp_family/templates/eduwisp_family/registrati.html
-#| msgid ""
-#| "Ci servono solo nome ed email. Se la conferma non arriva entro 48 ore, la "
-#| "richiesta si cancella da sola."
 msgid ""
 "I dati anagrafici e il codice fiscale servono solo a riconoscerti prima di "
 "approvare la registrazione: il codice fiscale è salvato cifrato. Se la "
@@ -1259,6 +1257,10 @@ msgstr ""
 #: eduwisp_portal/templates/eduwisp_portal/accedi.html
 msgid "Nome utente o password non corretti."
 msgstr "Incorrect username or password."
+
+#: eduwisp_portal/templates/eduwisp_portal/accedi.html
+msgid "Nome utente"
+msgstr "Username"
 
 #: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
 msgid "Codice di verifica"
