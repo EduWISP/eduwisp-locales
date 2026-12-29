@@ -16,6 +16,7 @@ Il progetto Django lo usa con:
 
 ```python
 import eduwisp_locales
+
 LANGUAGES = eduwisp_locales.LINGUE
 LOCALE_PATHS = [eduwisp_locales.cartella()]
 ```
