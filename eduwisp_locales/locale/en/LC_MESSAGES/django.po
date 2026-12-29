@@ -14,6 +14,29 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#: eduwisp_family/codice_fiscale.py
+msgid ""
+"Il codice fiscale deve avere 16 caratteri: controlla di averlo scritto bene."
+msgstr ""
+"The Italian tax code must have 16 characters: check that you typed it "
+"correctly."
+
+#: eduwisp_family/codice_fiscale.py
+msgid "Il codice fiscale non è valido: controlla di averlo scritto bene."
+msgstr "The Italian tax code is not valid: check that you typed it correctly."
+
+#: eduwisp_family/codice_fiscale.py
+msgid "Il codice fiscale non corrisponde al cognome."
+msgstr "The Italian tax code does not match the surname."
+
+#: eduwisp_family/codice_fiscale.py
+msgid "Il codice fiscale non corrisponde al nome."
+msgstr "The Italian tax code does not match the first name."
+
+#: eduwisp_family/codice_fiscale.py
+msgid "Il codice fiscale non corrisponde alla data di nascita."
+msgstr "The Italian tax code does not match the date of birth."
+
 #: eduwisp_family/pannello.py eduwisp_portal/albero.py
 msgid "Riepilogo"
 msgstr "Overview"
@@ -83,6 +106,41 @@ msgid "Nome"
 msgstr "Name"
 
 #: eduwisp_family/registrazione_web.py
+msgid "Cognome"
+msgstr "Surname"
+
+#: eduwisp_family/registrazione_web.py
+#: eduwisp_portal/templates/eduwisp_portal/accedi.html
+msgid "Nome utente"
+msgstr "Username"
+
+#: eduwisp_family/registrazione_web.py
+msgid "Da 3 a 30 caratteri: lettere, cifre, punto, trattino."
+msgstr "3 to 30 characters: letters, digits, dot, hyphen."
+
+#: eduwisp_family/registrazione_web.py
+msgid "Nome utente: da 3 a 30 caratteri tra lettere, cifre, . _ -"
+msgstr "Username: 3 to 30 characters among letters, digits, . _ -"
+
+#: eduwisp_family/registrazione_web.py
+msgid "Data di nascita"
+msgstr "Date of birth"
+
+#: eduwisp_family/registrazione_web.py
+#| msgid "Luogo fuori scala."
+msgid "Luogo di nascita"
+msgstr "Place of birth"
+
+#: eduwisp_family/registrazione_web.py
+msgid "Comune, o Stato se sei nato all'estero."
+msgstr "Town, or country if you were born abroad."
+
+#: eduwisp_family/registrazione_web.py
+#| msgid "Codice di verifica"
+msgid "Codice fiscale"
+msgstr "Italian tax code (codice fiscale)"
+
+#: eduwisp_family/registrazione_web.py
 msgid "Indirizzo email"
 msgstr "Email address"
 
@@ -109,6 +167,15 @@ msgid "Lascia vuoto questo campo"
 msgstr "Leave this field empty"
 
 #: eduwisp_family/registrazione_web.py
+#| msgid "Data di nascita non valida (AAAA-MM-GG)."
+msgid "Data di nascita non valida."
+msgstr "Invalid date of birth."
+
+#: eduwisp_family/registrazione_web.py
+msgid "Per registrarti devi essere maggiorenne."
+msgstr "You must be an adult to sign up."
+
+#: eduwisp_family/registrazione_web.py
 msgid "Le due password non coincidono."
 msgstr "The two passwords do not match."
 
@@ -116,6 +183,10 @@ msgstr "The two passwords do not match."
 #, python-format
 msgid "Usa almeno %(n)s caratteri."
 msgstr "Use at least %(n)s characters."
+
+#: eduwisp_family/registrazione_web.py
+msgid "Questo nome utente è già usato: scegline un altro."
+msgstr "This username is already taken: choose another one."
 
 #: eduwisp_family/registrazione_web.py
 msgid "Troppe registrazioni in attesa: riprova tra qualche ora."
@@ -1018,12 +1089,18 @@ msgid "Serve questa dichiarazione per registrarti."
 msgstr "This declaration is required to sign up."
 
 #: eduwisp_family/templates/eduwisp_family/registrati.html
+#| msgid ""
+#| "Ci servono solo nome ed email. Se la conferma non arriva entro 48 ore, la "
+#| "richiesta si cancella da sola."
 msgid ""
-"Ci servono solo nome ed email. Se la conferma non arriva entro 48 ore, la "
-"richiesta si cancella da sola."
+"I dati anagrafici e il codice fiscale servono solo a riconoscerti prima di "
+"approvare la registrazione: il codice fiscale è salvato cifrato. Se la "
+"conferma dell'email non arriva entro 48 ore, la richiesta si cancella da "
+"sola."
 msgstr ""
-"We only need your name and email. If the confirmation does not arrive within"
-" 48 hours, the request deletes itself."
+"Your personal details and tax code are only used to recognise you before the"
+" registration is approved: the tax code is stored encrypted. If the email "
+"confirmation does not arrive within 48 hours, the request deletes itself."
 
 #: eduwisp_family/templates/eduwisp_family/registrati_conferma.html
 msgid "Conferma l'indirizzo"
@@ -1100,12 +1177,10 @@ msgid "Troppi codici sbagliati: riprova tra 15 minuti."
 msgstr "Too many wrong codes: try again in 15 minutes."
 
 #: eduwisp_portal/accesso.py
-#| msgid "Codice non valido o scaduto."
 msgid "Codice non corretto."
 msgstr "Incorrect code."
 
 #: eduwisp_portal/albero.py eduwisp_portal/templates/eduwisp_portal/base.html
-#| msgid "Richieste"
 msgid "Richieste di app"
 msgstr "App requests"
 
@@ -1137,7 +1212,6 @@ msgid "Scrivi cosa è successo."
 msgstr "Write what happened."
 
 #: eduwisp_portal/segnalazioni.py
-#| msgid "Minuti non validi."
 msgid "Dati non validi."
 msgstr "Invalid data."
 
@@ -1159,7 +1233,6 @@ msgstr "not compliant"
 
 #: eduwisp_portal/templates/eduwisp_portal/_dispositivo.html
 #, python-format
-#| msgid "Ultimo contatto"
 msgid "ultimo contatto %(tempo)s fa"
 msgstr "last contact %(tempo)s ago"
 
@@ -1184,14 +1257,8 @@ msgstr ""
 "teacher, teacher or family."
 
 #: eduwisp_portal/templates/eduwisp_portal/accedi.html
-#| msgid "Le due password non coincidono."
 msgid "Nome utente o password non corretti."
 msgstr "Incorrect username or password."
-
-#: eduwisp_portal/templates/eduwisp_portal/accedi.html
-#| msgid "Nome utente o email"
-msgid "Nome utente"
-msgstr "Username"
 
 #: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
 msgid "Codice di verifica"
@@ -1246,7 +1313,6 @@ msgstr "Class %(sezione)s"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
 #: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
-#| msgid "Nessun numero."
 msgid "Nessuno studente."
 msgstr "No students."
 
@@ -1258,13 +1324,11 @@ msgstr "Classes"
 #: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
 #: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
 #: eduwisp_portal/templates/eduwisp_portal/albero/base.html
-#| msgid "Nessun avviso."
 msgid "Nessuna classe."
 msgstr "No classes."
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
 #: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
-#| msgid "Nessun dispositivo collegato."
 msgid "Nessun dispositivo."
 msgstr "No devices."
 
@@ -1279,12 +1343,10 @@ msgid "Studente"
 msgstr "Student"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
-#| msgid "App sempre consentite"
 msgid "App consentite"
 msgstr "Allowed apps"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
-#| msgid "Il nome è obbligatorio."
 msgid "obbligatoria"
 msgstr "required"
 
@@ -1293,12 +1355,10 @@ msgid "Nessuna app indicata dalla scuola."
 msgstr "No apps set by the school."
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
-#| msgid "Bloccata"
 msgid "Sbloccate ora"
 msgstr "Unlocked now"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
-#| msgid "alle"
 msgid "Fino alle"
 msgstr "Until"
 
@@ -1307,7 +1367,6 @@ msgid "Da"
 msgstr "By"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
-#| msgid "Bloccata"
 msgid "Blocca ora"
 msgstr "Block now"
 
@@ -1320,7 +1379,6 @@ msgid "scegli un'app"
 msgstr "choose an app"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
-#| msgid "Aperto"
 msgid "per"
 msgstr "for"
 
@@ -1329,7 +1387,6 @@ msgid "quanto tempo?"
 msgstr "how long?"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
-#| msgid "Bloccata"
 msgid "Sblocca"
 msgstr "Unlock"
 
@@ -1353,12 +1410,10 @@ msgid "Non conforme"
 msgstr "Not compliant"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
-#| msgid "Ultimo contatto"
 msgid "Senza contatto"
 msgstr "No contact"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
-#| msgid "Confermo"
 msgid "Conforme"
 msgstr "Compliant"
 
@@ -1376,7 +1431,6 @@ msgid "Relazione"
 msgstr "Relationship"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_famiglia.html
-#| msgid "Dispositivi"
 msgid "Dispositivi affidati"
 msgstr "Devices on loan"
 
@@ -1434,7 +1488,6 @@ msgid "Inviata il"
 msgstr "Sent on"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
-#| msgid "Nessun avviso."
 msgid "Nessuna segnalazione."
 msgstr "No reports."
 
@@ -1513,7 +1566,6 @@ msgid "docenti"
 msgstr "teachers"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
-#| msgid "I miei figli"
 msgid "I miei incarichi"
 msgstr "My assignments"
 
@@ -1565,12 +1617,10 @@ msgid "Firma"
 msgstr "Signature"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
-#| msgid "posizione fuori scala."
 msgid "posizione sconosciuta"
 msgstr "unknown location"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
-#| msgid "attivo"
 msgid "Attivo"
 msgstr "Active"
 
@@ -1587,12 +1637,10 @@ msgid "Valida"
 msgstr "Valid"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
-#| msgid "App non valida."
 msgid "Non valida"
 msgstr "Not valid"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
-#| msgid "Nessuno."
 msgid "Nessun SOS."
 msgstr "No SOS alerts."
 
@@ -1627,7 +1675,6 @@ msgid "Favorevole"
 msgstr "In favour"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
-#| msgid "Nessun numero."
 msgid "Nessun parere."
 msgstr "No opinions."
 
@@ -1674,17 +1721,14 @@ msgstr "by %(chi)s"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
 #, python-format
-#| msgid "Aggiornata il %(il)s"
 msgid "il %(il)s"
 msgstr "on %(il)s"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/base.html
-#| msgid "Collega un nuovo dispositivo"
 msgid "Cerca studente, classe o dispositivo"
 msgstr "Search for a student, class or device"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/base.html
-#| msgid "Collega un nuovo dispositivo"
 msgid "Cerca studente, classe, dispositivo"
 msgstr "Search student, class, device"
 
@@ -1750,7 +1794,6 @@ msgid "Istituti"
 msgstr "Schools"
 
 #: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
-#| msgid "attivo"
 msgid "disattivato"
 msgstr "disabled"
 
@@ -1833,7 +1876,6 @@ msgstr "Choose"
 
 #: eduwisp_portal/templates/eduwisp_portal/base.html
 #, python-format
-#| msgid "Togli %(nome)s"
 msgid "Esci (%(nome)s)"
 msgstr "Sign out (%(nome)s)"
 
@@ -1846,7 +1888,6 @@ msgid "Codice sorgente"
 msgstr "Source code"
 
 #: eduwisp_portal/templates/eduwisp_portal/nessun_ruolo.html
-#| msgid "Nessuno."
 msgid "Nessun ruolo"
 msgstr "No role"
 
@@ -1863,7 +1904,6 @@ msgstr ""
 "school office."
 
 #: eduwisp_portal/templates/eduwisp_portal/sola_lettura.html
-#| msgid "App sempre consentite"
 msgid "Operazione non consentita"
 msgstr "Operation not allowed"
 
@@ -1909,7 +1949,6 @@ msgid "nome o cognome"
 msgstr "first or last name"
 
 #: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
-#| msgid "Filtro web"
 msgid "Filtra"
 msgstr "Filter"
 
@@ -1924,7 +1963,6 @@ msgid "Persona (%(totale)s)"
 msgstr "Person (%(totale)s)"
 
 #: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
-#| msgid "attivo"
 msgid "Motivo"
 msgstr "Reason"
 
@@ -1973,7 +2011,6 @@ msgid "Docente"
 msgstr "Teacher"
 
 #: eduwisp_portal/vista.py
-#| msgid "Familiari"
 msgid "Famiglia"
 msgstr "Family"
 

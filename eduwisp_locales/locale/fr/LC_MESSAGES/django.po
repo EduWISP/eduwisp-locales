@@ -14,6 +14,27 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+#: eduwisp_family/codice_fiscale.py
+msgid ""
+"Il codice fiscale deve avere 16 caratteri: controlla di averlo scritto bene."
+msgstr ""
+
+#: eduwisp_family/codice_fiscale.py
+msgid "Il codice fiscale non è valido: controlla di averlo scritto bene."
+msgstr ""
+
+#: eduwisp_family/codice_fiscale.py
+msgid "Il codice fiscale non corrisponde al cognome."
+msgstr ""
+
+#: eduwisp_family/codice_fiscale.py
+msgid "Il codice fiscale non corrisponde al nome."
+msgstr ""
+
+#: eduwisp_family/codice_fiscale.py
+msgid "Il codice fiscale non corrisponde alla data di nascita."
+msgstr ""
+
 #: eduwisp_family/pannello.py eduwisp_portal/albero.py
 msgid "Riepilogo"
 msgstr ""
@@ -80,6 +101,39 @@ msgid "Nome"
 msgstr ""
 
 #: eduwisp_family/registrazione_web.py
+msgid "Cognome"
+msgstr ""
+
+#: eduwisp_family/registrazione_web.py
+#: eduwisp_portal/templates/eduwisp_portal/accedi.html
+msgid "Nome utente"
+msgstr ""
+
+#: eduwisp_family/registrazione_web.py
+msgid "Da 3 a 30 caratteri: lettere, cifre, punto, trattino."
+msgstr ""
+
+#: eduwisp_family/registrazione_web.py
+msgid "Nome utente: da 3 a 30 caratteri tra lettere, cifre, . _ -"
+msgstr ""
+
+#: eduwisp_family/registrazione_web.py
+msgid "Data di nascita"
+msgstr ""
+
+#: eduwisp_family/registrazione_web.py
+msgid "Luogo di nascita"
+msgstr ""
+
+#: eduwisp_family/registrazione_web.py
+msgid "Comune, o Stato se sei nato all'estero."
+msgstr ""
+
+#: eduwisp_family/registrazione_web.py
+msgid "Codice fiscale"
+msgstr ""
+
+#: eduwisp_family/registrazione_web.py
 msgid "Indirizzo email"
 msgstr ""
 
@@ -104,12 +158,24 @@ msgid "Lascia vuoto questo campo"
 msgstr ""
 
 #: eduwisp_family/registrazione_web.py
+msgid "Data di nascita non valida."
+msgstr ""
+
+#: eduwisp_family/registrazione_web.py
+msgid "Per registrarti devi essere maggiorenne."
+msgstr ""
+
+#: eduwisp_family/registrazione_web.py
 msgid "Le due password non coincidono."
 msgstr ""
 
 #: eduwisp_family/registrazione_web.py
 #, python-format
 msgid "Usa almeno %(n)s caratteri."
+msgstr ""
+
+#: eduwisp_family/registrazione_web.py
+msgid "Questo nome utente è già usato: scegline un altro."
 msgstr ""
 
 #: eduwisp_family/registrazione_web.py
@@ -990,8 +1056,10 @@ msgstr ""
 
 #: eduwisp_family/templates/eduwisp_family/registrati.html
 msgid ""
-"Ci servono solo nome ed email. Se la conferma non arriva entro 48 ore, la "
-"richiesta si cancella da sola."
+"I dati anagrafici e il codice fiscale servono solo a riconoscerti prima di "
+"approvare la registrazione: il codice fiscale è salvato cifrato. Se la "
+"conferma dell'email non arriva entro 48 ore, la richiesta si cancella da "
+"sola."
 msgstr ""
 
 #: eduwisp_family/templates/eduwisp_family/registrati_conferma.html
@@ -1137,10 +1205,6 @@ msgstr ""
 
 #: eduwisp_portal/templates/eduwisp_portal/accedi.html
 msgid "Nome utente o password non corretti."
-msgstr ""
-
-#: eduwisp_portal/templates/eduwisp_portal/accedi.html
-msgid "Nome utente"
 msgstr ""
 
 #: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
