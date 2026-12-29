@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eduwisp-locales"
+version = "1.0.0"
+description = "EduWISP: traduzioni delle interfacce (gettext) per tutti i moduli (ADR-0049)"
+readme = "README.md"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE", "NOTICE.md"]
+requires-python = ">=3.13"
+authors = [{ name = "Michele Salerno e i contributori di EduWISP" }]
+dependencies = []
+
+[project.optional-dependencies]
+strumenti = ["Django>=5.2,<5.3", "polib>=1.2"]
+test = ["pytest>=8", "polib>=1.2", "Django>=5.2,<5.3"]
+
+[project.urls]
+Homepage = "https://github.com/EduWISP/eduwisp-locales"
+Documentation = "https://eduwisp.org/docs/"
+
+[tool.setuptools.packages.find]
+include = ["eduwisp_locales*"]
+
+[tool.setuptools.package-data]
+eduwisp_locales = ["locale/*/LC_MESSAGES/*.po", "locale/*/LC_MESSAGES/*.mo"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

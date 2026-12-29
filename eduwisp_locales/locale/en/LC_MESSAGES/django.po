@@ -1,0 +1,1982 @@
+# Traduzioni delle interfacce di EduWISP (ADR-0049).
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Michele Salerno e i contributori di EduWISP
+msgid ""
+msgstr ""
+"Project-Id-Version: eduwisp-locales\n"
+"Report-Msgid-Bugs-To: https://github.com/EduWISP/eduwisp-locales/issues\n"
+"PO-Revision-Date: 2026-12-30 00:00+0100\n"
+"Last-Translator: EduWISP\n"
+"Language-Team: EduWISP\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: eduwisp_family/pannello.py eduwisp_portal/albero.py
+msgid "Riepilogo"
+msgstr "Overview"
+
+#: eduwisp_family/pannello.py eduwisp_portal/albero.py
+#: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "Dispositivi"
+msgstr "Devices"
+
+#: eduwisp_family/pannello.py
+msgid "Regole"
+msgstr "Rules"
+
+#: eduwisp_family/pannello.py
+#: eduwisp_family/templates/eduwisp_family/pannello/_app.html
+#: eduwisp_portal/albero.py
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "App"
+msgstr "Apps"
+
+#: eduwisp_family/pannello.py
+msgid "Siti"
+msgstr "Websites"
+
+#: eduwisp_family/pannello.py
+msgid "Posizione"
+msgstr "Location"
+
+#: eduwisp_family/pannello.py
+msgid "Richieste"
+msgstr "Requests"
+
+#: eduwisp_family/pannello.py
+msgid "Durata della pausa non valida."
+msgstr "Invalid pause length."
+
+#: eduwisp_family/pannello.py
+msgid "Tempo al giorno: scrivi i minuti, o lascia vuoto per nessun limite."
+msgstr "Time per day: enter the minutes, or leave empty for no limit."
+
+#: eduwisp_family/pannello.py
+msgid "Limiti per app: scrivi i minuti, o lascia vuoto."
+msgstr "Limits per app: enter the minutes, or leave empty."
+
+#: eduwisp_family/registrazione.py
+msgid "Il tuo account EduWISP è attivo"
+msgstr "Your EduWISP account is active"
+
+#: eduwisp_family/registrazione.py
+#, python-format
+msgid ""
+"Ciao %(nome)s,\n"
+"\n"
+"la tua registrazione è stata approvata. Accedi dall'app EduWISP Famiglia con il tuo indirizzo email e la password che hai scelto: al primo accesso l'app ti guiderà ad attivare la verifica in due passaggi.\n"
+msgstr ""
+"Hello %(nome)s,\n"
+"\n"
+"your registration has been approved. Sign in from the EduWISP Family app with your email address and the password you chose: the first time, the app will guide you to turn on two-step verification.\n"
+
+#: eduwisp_family/registrazione_web.py
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Nome"
+msgstr "Name"
+
+#: eduwisp_family/registrazione_web.py
+msgid "Indirizzo email"
+msgstr "Email address"
+
+#: eduwisp_family/registrazione_web.py
+#: eduwisp_family/templates/eduwisp_family/pannello/accedi.html
+#: eduwisp_portal/templates/eduwisp_portal/accedi.html
+msgid "Password"
+msgstr "Password"
+
+#: eduwisp_family/registrazione_web.py
+msgid "Ripeti la password"
+msgstr "Repeat the password"
+
+#: eduwisp_family/registrazione_web.py
+msgid ""
+"Dichiaro di essere maggiorenne e di esercitare la responsabilità genitoriale"
+" (o la tutela) sui figli che aggiungerò."
+msgstr ""
+"I declare that I am an adult and that I have parental responsibility (or "
+"guardianship) for the children I will add."
+
+#: eduwisp_family/registrazione_web.py
+msgid "Lascia vuoto questo campo"
+msgstr "Leave this field empty"
+
+#: eduwisp_family/registrazione_web.py
+msgid "Le due password non coincidono."
+msgstr "The two passwords do not match."
+
+#: eduwisp_family/registrazione_web.py
+#, python-format
+msgid "Usa almeno %(n)s caratteri."
+msgstr "Use at least %(n)s characters."
+
+#: eduwisp_family/registrazione_web.py
+msgid "Troppe registrazioni in attesa: riprova tra qualche ora."
+msgstr "Too many pending registrations: try again in a few hours."
+
+#: eduwisp_family/registrazione_web.py
+msgid "Conferma la registrazione a EduWISP"
+msgstr "Confirm your EduWISP registration"
+
+#: eduwisp_family/registrazione_web.py
+#, python-format
+msgid ""
+"Ciao %(nome)s,\n"
+"\n"
+"per confermare il tuo indirizzo email apri questo link entro 48 ore:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"Dopo la conferma, un amministratore approverà la registrazione e riceverai un'altra email. Se non sei stato tu, ignora questo messaggio: senza conferma la richiesta si cancella da sola.\n"
+msgstr ""
+"Hello %(nome)s,\n"
+"\n"
+"to confirm your email address, open this link within 48 hours:\n"
+"\n"
+"%(link)s\n"
+"\n"
+"After the confirmation, an administrator will approve the registration and you will receive another email. If this wasn't you, ignore this message: without a confirmation the request deletes itself.\n"
+
+#: eduwisp_family/services.py
+msgid "Il nome è obbligatorio."
+msgstr "The name is required."
+
+#: eduwisp_family/services.py
+msgid "ruolo: valore non valido."
+msgstr "role: invalid value."
+
+#: eduwisp_family/services.py
+msgid "Codice non valido o scaduto."
+msgstr "Invalid or expired code."
+
+#: eduwisp_family/services.py
+#, python-format
+msgid "Segui già %(nome)s."
+msgstr "You already follow %(nome)s."
+
+#: eduwisp_family/services.py
+#, python-format
+msgid "%(campo)s: serve un elenco di identificativi di app."
+msgstr "%(campo)s: a list of app identifiers is required."
+
+#: eduwisp_family/services.py
+#, python-format
+msgid "%(campo)s: ora non valida (HH:MM)."
+msgstr "%(campo)s: invalid time (HH:MM)."
+
+#: eduwisp_family/services.py
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "App bloccate"
+msgstr "Blocked apps"
+
+#: eduwisp_family/services.py
+msgid "Solo le app scelte: vero o falso."
+msgstr "Only the chosen apps: true or false."
+
+#: eduwisp_family/services.py
+msgid "Approva le app nuove: vero o falso."
+msgstr "Approve new apps: true or false."
+
+#: eduwisp_family/services.py
+msgid "App scelte"
+msgstr "Chosen apps"
+
+#: eduwisp_family/services.py
+msgid "App sempre consentite"
+msgstr "Always allowed apps"
+
+#: eduwisp_family/services.py
+msgid "Limiti per app: identificativo → minuti tra 0 e 1440."
+msgstr "Limits per app: identifier → minutes between 0 and 1440."
+
+#: eduwisp_family/services.py
+msgid "Limite giornaliero: minuti tra 0 e 1440, oppure nessuno."
+msgstr "Daily limit: minutes between 0 and 1440, or none."
+
+#: eduwisp_family/services.py
+msgid "Blocco notturno"
+msgstr "Night block"
+
+#: eduwisp_family/services.py
+msgid "Blocco notturno: servono sia l'inizio sia la fine."
+msgstr "Night block: both the start and the end are needed."
+
+#: eduwisp_family/services.py
+msgid "Blocca le chiamate: vero o falso."
+msgstr "Block calls: true or false."
+
+#: eduwisp_family/services.py
+msgid "Prima aggiungi almeno un numero che può sempre chiamare."
+msgstr "First add at least one number that can always be called."
+
+#: eduwisp_family/services.py
+msgid "PIN non valido."
+msgstr "Invalid PIN."
+
+#: eduwisp_family/services.py
+msgid "Minuti non validi."
+msgstr "Invalid minutes."
+
+#: eduwisp_family/services.py
+#, python-format
+msgid "Minuti tra 1 e %(n)s."
+msgstr "Minutes between 1 and %(n)s."
+
+#: eduwisp_family/services.py
+msgid "App non valida."
+msgstr "Invalid app."
+
+#: eduwisp_family/services.py
+msgid "La posizione di questo dispositivo è spenta."
+msgstr "Location is off on this device."
+
+#: eduwisp_family/services.py
+msgid "Il nome del luogo è obbligatorio."
+msgstr "The place name is required."
+
+#: eduwisp_family/services.py
+msgid "Luogo: lat, lon e raggio numerici."
+msgstr "Place: lat, lon and radius must be numbers."
+
+#: eduwisp_family/services.py
+msgid "Luogo fuori scala."
+msgstr "Place out of range."
+
+#: eduwisp_family/services.py
+#, python-format
+msgid "Al massimo %(n)s luoghi."
+msgstr "At most %(n)s places."
+
+#: eduwisp_family/services.py
+msgid "Numero di telefono non valido."
+msgstr "Invalid phone number."
+
+#: eduwisp_family/services.py
+msgid "Questo numero c'è già."
+msgstr "This number is already there."
+
+#: eduwisp_family/services.py
+#, python-format
+msgid "Al massimo %(n)s numeri."
+msgstr "At most %(n)s numbers."
+
+#: eduwisp_family/services.py
+#, python-format
+msgid "È l'ultimo numero di %(nome)s: prima togli il blocco delle chiamate."
+msgstr "It is %(nome)s's last number: first turn off the call block."
+
+#: eduwisp_family/services.py
+msgid "Posizione: vero o falso."
+msgstr "Location: true or false."
+
+#: eduwisp_family/services.py
+msgid "Si può spegnere solo un computer."
+msgstr "Only a computer can be shut down."
+
+#: eduwisp_family/services.py
+msgid "Spegnimento: tra 1 e 30 minuti."
+msgstr "Shutdown: between 1 and 30 minutes."
+
+#: eduwisp_family/services.py
+msgid "La richiesta è già stata decisa."
+msgstr "The request has already been decided."
+
+#: eduwisp_family/services.py
+msgid "app: elenco non valido."
+msgstr "apps: invalid list."
+
+#: eduwisp_family/services.py
+msgid "app: pacchetto e nome."
+msgstr "apps: package and name."
+
+#: eduwisp_family/services.py
+msgid "Minuti tra 0 e 1440, oppure nessuno."
+msgstr "Minutes between 0 and 1440, or none."
+
+#: eduwisp_family/services.py
+msgid "App non presente sui dispositivi del figlio."
+msgstr "App not found on the child's devices."
+
+#: eduwisp_family/services.py
+msgid "protezioni: oggetto non valido."
+msgstr "protections: invalid object."
+
+#: eduwisp_family/services.py
+msgid "chiamate: stato non valido."
+msgstr "calls: invalid state."
+
+#: eduwisp_family/services.py
+msgid "funzioni: elenco non valido."
+msgstr "features: invalid list."
+
+#: eduwisp_family/services.py
+msgid "posizione: lat e lon numerici."
+msgstr "location: lat and lon must be numbers."
+
+#: eduwisp_family/services.py
+msgid "posizione fuori scala."
+msgstr "location out of range."
+
+#: eduwisp_family/services.py
+msgid "uso: elenco non valido."
+msgstr "usage: invalid list."
+
+#: eduwisp_family/services.py
+msgid "uso: pacchetto e secondi."
+msgstr "usage: package and seconds."
+
+#: eduwisp_family/services.py
+msgid "C'è già una richiesta in attesa."
+msgstr "There is already a pending request."
+
+#: eduwisp_family/services.py
+msgid "La scelta è solo dai 18 anni."
+msgstr "This choice is only from age 18."
+
+#: eduwisp_family/services.py
+msgid "posizione: valori non validi."
+msgstr "location: invalid values."
+
+#: eduwisp_family/services.py
+msgid "posizione: fuori dai limiti."
+msgstr "location: out of bounds."
+
+#: eduwisp_family/services.py
+msgid "tipo: non valido."
+msgstr "type: invalid."
+
+#: eduwisp_family/services.py
+msgid "luogo: non valido."
+msgstr "place: invalid."
+
+#: eduwisp_family/services.py
+msgid "posizione: solo per «sono in pericolo»."
+msgstr "location: only for “I am in danger”."
+
+#: eduwisp_family/services.py
+msgid "Troppe richieste oggi: chiama il 112 o il 19696."
+msgstr "Too many requests today: call 112 or 19696."
+
+#: eduwisp_family/services.py
+msgid "Da maggiorenne il filtro web lo decide il ragazzo."
+msgstr "Once of age, the young person decides on the web filter."
+
+#: eduwisp_family/services.py
+msgid "Categorie: {categoria: vero per bloccarla, falso per aprirla}."
+msgstr "Categories: {category: true to block it, false to allow it}."
+
+#: eduwisp_family/services.py
+#, python-format
+msgid "Un sito non può essere sia consentito sia bloccato: %(sito)s."
+msgstr "A website cannot be both allowed and blocked: %(sito)s."
+
+#: eduwisp_family/services.py
+msgid "Fino a 18 anni il filtro web lo decidono i familiari."
+msgstr "Until age 18, family members decide on the web filter."
+
+#: eduwisp_family/services.py
+msgid "sito: nome non valido."
+msgstr "website: invalid name."
+
+#: eduwisp_family/services.py
+msgid "categoria: non valida."
+msgstr "category: invalid."
+
+#: eduwisp_family/services.py
+msgid "Troppi siti consentiti: togline qualcuno."
+msgstr "Too many allowed websites: remove some."
+
+#: eduwisp_family/templates/eduwisp_family/_lingua.html
+#: eduwisp_portal/templates/eduwisp_portal/_lingua.html
+msgid "Lingua"
+msgstr "Language"
+
+#: eduwisp_family/templates/eduwisp_family/_lingua.html
+#: eduwisp_portal/templates/eduwisp_portal/_lingua.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "Cambia"
+msgstr "Change"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_app.html
+msgid "Bloccata"
+msgstr "Blocked"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_app.html
+msgid "Minuti al giorno"
+msgstr "Minutes per day"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_app.html
+#, python-format
+msgid "Blocca %(nome)s"
+msgstr "Block %(nome)s"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_app.html
+#, python-format
+msgid "Minuti al giorno per %(nome)s"
+msgstr "Minutes per day for %(nome)s"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_app.html
+#, python-format
+msgid "Salva le app di %(nome)s"
+msgstr "Save %(nome)s's apps"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_app.html
+msgid "Il dispositivo non ha ancora mandato l'elenco delle app."
+msgstr "The device has not sent its app list yet."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_app.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_posizione.html
+msgid "Nessun dispositivo collegato."
+msgstr "No device connected."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_app.html
+msgid ""
+"Minuti vuoti: nessun limite per quell'app. Le app di emergenza e del "
+"telefono restano sempre disponibili."
+msgstr ""
+"Empty minutes: no limit for that app. Emergency and phone apps are always "
+"available."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
+msgid "Dispositivo"
+msgstr "Device"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "Stato"
+msgstr "Status"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
+msgid "Ultimo contatto"
+msgstr "Last contact"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+msgid "Versione app"
+msgstr "App version"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+msgid "Limite al giorno"
+msgstr "Daily limit"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+msgid "Non risponde"
+msgstr "Not responding"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+msgid "Protetto"
+msgstr "Protected"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+msgid "Protezioni spente"
+msgstr "Protections off"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+msgid "Chiede la rimozione"
+msgstr "Asks to be removed"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+msgid "Aggiornamento disponibile"
+msgstr "Update available"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+#, python-format
+msgid "%(n)s min"
+msgstr "%(n)s min"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+msgid "nessuno"
+msgstr "none"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+msgid ""
+"Nessun dispositivo collegato. Collegalo con il codice dall'app Genitore."
+msgstr "No device connected. Connect it with the code from the Parent app."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+msgid "Codice per collegare il dispositivo:"
+msgstr "Code to connect the device:"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+#, python-format
+msgid ""
+"Scrivilo nell'app del figlio entro %(valido_minuti)s minuti. Non viene "
+"mostrato di nuovo."
+msgstr ""
+"Enter it in the child's app within %(valido_minuti)s minutes. It will not be"
+" shown again."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+msgid "Collega un nuovo dispositivo"
+msgstr "Connect a new device"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_figlio.html
+#, python-format
+msgid "Schede di %(nome)s"
+msgstr "%(nome)s's tabs"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_posizione.html
+#, python-format
+msgid ""
+"Ogni volta che apri questa scheda l'accesso alla posizione resta registrato,"
+" e %(nome)s può vederlo."
+msgstr ""
+"Every time you open this tab, the access to the location is recorded, and "
+"%(nome)s can see it."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_posizione.html
+#, python-format
+msgid "Aggiornata il %(il)s"
+msgstr "Updated on %(il)s"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_posizione.html
+msgid "Posizione non disponibile in questo momento"
+msgstr "Location not available right now"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_posizione.html
+msgid "Posizione spenta su questo dispositivo"
+msgstr "Location is off on this device"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_posizione.html
+msgid "Chi ha guardato la posizione"
+msgstr "Who looked at the location"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_posizione.html
+msgid "Nessuno."
+msgstr "Nobody."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Sola lettura: le regole non si possono cambiare."
+msgstr "Read only: the rules cannot be changed."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Tempo al giorno"
+msgstr "Time per day"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+#, python-format
+msgid "%(n)s minuti"
+msgstr "%(n)s minutes"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "nessun limite"
+msgstr "no limit"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Notte"
+msgstr "Night"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+#, python-format
+msgid "dalle %(dalle)s alle %(fino)s"
+msgstr "from %(dalle)s to %(fino)s"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "non impostata"
+msgstr "not set"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Chiamate"
+msgstr "Calls"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "solo i numeri consentiti"
+msgstr "only the allowed numbers"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "libere"
+msgstr "free"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "(le emergenze sono sempre possibili)"
+msgstr "(emergency calls are always possible)"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "App nuove"
+msgstr "New apps"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "da approvare"
+msgstr "to be approved"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Tempo al giorno, in minuti"
+msgstr "Time per day, in minutes"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Vuoto: nessun limite."
+msgstr "Empty: no limit."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "dalle"
+msgstr "from"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "alle"
+msgstr "to"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Vuoti tutti e due: nessuna pausa notturna."
+msgstr "Both empty: no night pause."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Le app nuove vanno approvate"
+msgstr "New apps must be approved"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Chiamate solo verso i numeri consentiti"
+msgstr "Calls only to the allowed numbers"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Le chiamate di emergenza sono sempre possibili."
+msgstr "Emergency calls are always possible."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Salva le regole"
+msgstr "Save the rules"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid ""
+"Valgono per tutti i dispositivi del figlio. Blocchi e limiti per app: scheda"
+" «App». Filtro dei siti: scheda «Siti»."
+msgstr ""
+"They apply to all the child's devices. Blocks and limits per app: “Apps” "
+"tab. Website filter: “Websites” tab."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Filtro web"
+msgstr "Web filter"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "attivo"
+msgstr "on"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "spento"
+msgstr "off"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Familiari"
+msgstr "Family members"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Numeri sempre consentiti"
+msgstr "Always allowed numbers"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid ""
+"Il figlio li può chiamare anche quando le chiamate sono limitate. Valgono "
+"per tutti i figli della famiglia. Le emergenze (112) sono sempre possibili."
+msgstr ""
+"The child can call them even when calls are limited. They apply to all the "
+"children in the family. Emergency calls (112) are always possible."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Numero"
+msgstr "Number"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+#, python-format
+msgid "Togli %(nome)s"
+msgstr "Remove %(nome)s"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Togli"
+msgstr "Remove"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Nessun numero."
+msgstr "No numbers."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Aggiungi"
+msgstr "Add"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+msgid "Quando"
+msgstr "When"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+msgid "Cosa chiede"
+msgstr "What is asked"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Nota"
+msgstr "Note"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+#, python-format
+msgid "%(minuti)s minuti per %(nome)s"
+msgstr "%(minuti)s minutes for %(nome)s"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+#, python-format
+msgid "%(minuti)s minuti"
+msgstr "%(minuti)s minutes"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+msgid "In attesa"
+msgstr "Pending"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+msgid "Concedi"
+msgstr "Grant"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Rifiuta"
+msgstr "Refuse"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+msgid "Concessa"
+msgstr "Granted"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Rifiutata"
+msgstr "Refused"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Nessuna richiesta."
+msgstr "No requests."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_riepilogo.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "dispositivi"
+msgstr "devices"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_riepilogo.html
+msgid "avvisi da leggere"
+msgstr "notices to read"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_riepilogo.html
+msgid "richieste in attesa"
+msgstr "pending requests"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_riepilogo.html
+msgid "minuti extra oggi"
+msgstr "extra minutes today"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_riepilogo.html
+msgid "Pausa"
+msgstr "Pause"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_riepilogo.html
+#, python-format
+msgid "In pausa fino alle %(fino)s"
+msgstr "Paused until %(fino)s"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_riepilogo.html
+msgid "Togli la pausa"
+msgstr "End the pause"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_riepilogo.html
+msgid "Blocca subito tutto, tranne le chiamate di emergenza."
+msgstr "Block everything now, except emergency calls."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_riepilogo.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+#, python-format
+msgid "%(m)s minuti"
+msgstr "%(m)s minutes"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_riepilogo.html
+msgid "Avvisi"
+msgstr "Notices"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_riepilogo.html
+msgid "Nuovo"
+msgstr "New"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_riepilogo.html
+msgid "Nessun avviso."
+msgstr "No notices."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Fascia d'età:"
+msgstr "Age group:"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "(manca la data di nascita: si usa la fascia più protetta)"
+msgstr "(date of birth missing: the most protective group is used)"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Da maggiorenne il filtro dei siti lo decide il ragazzo."
+msgstr "Once of age, the young person decides on the website filter."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Categorie bloccate"
+msgstr "Blocked categories"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "consigliata per l'età"
+msgstr "recommended for the age"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+#, python-format
+msgid "non applicata da: %(chi)s"
+msgstr "not applied by: %(chi)s"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Siti sempre consentiti, uno per riga"
+msgstr "Always allowed websites, one per line"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Siti sempre bloccati, uno per riga"
+msgstr "Always blocked websites, one per line"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Salva il filtro dei siti"
+msgstr "Save the website filter"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Richieste di aprire un sito"
+msgstr "Requests to open a website"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Sito"
+msgstr "Website"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Apri il sito"
+msgstr "Open the website"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Aperto"
+msgstr "Opened"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Tentativi bloccati"
+msgstr "Blocked attempts"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+#, python-format
+msgid "Oggi: %(n)s"
+msgstr "Today: %(n)s"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+msgid "Categoria"
+msgstr "Category"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_tutti.html
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_famiglia.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+msgid "I miei figli"
+msgstr "My children"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_tutti.html
+#, python-format
+msgid "%(n)s dispositivo"
+msgid_plural "%(n)s dispositivi"
+msgstr[0] "%(n)s device"
+msgstr[1] "%(n)s devices"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_tutti.html
+#, python-format
+msgid "%(n)s avviso da leggere"
+msgid_plural "%(n)s avvisi da leggere"
+msgstr[0] "%(n)s notice to read"
+msgstr[1] "%(n)s notices to read"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_tutti.html
+#, python-format
+msgid "%(n)s richiesta in attesa"
+msgid_plural "%(n)s richieste in attesa"
+msgstr[0] "%(n)s pending request"
+msgstr[1] "%(n)s pending requests"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_tutti.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Tutto in ordine"
+msgstr "All good"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/_tutti.html
+msgid ""
+"Non segui ancora nessun figlio. Aggiungilo dall'app Genitore, poi torna qui."
+msgstr ""
+"You don't follow any child yet. Add one from the Parent app, then come back "
+"here."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/accedi.html
+#: eduwisp_portal/templates/eduwisp_portal/accedi.html
+msgid "Accedi"
+msgstr "Sign in"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/accedi.html
+msgid "Nome utente o email"
+msgstr "Username or email"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+msgid "Vai al contenuto"
+msgstr "Skip to content"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "Sicurezza"
+msgstr "Security"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+msgid "Esci"
+msgstr "Sign out"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+msgid "Nessun figlio ancora: aggiungilo dall'app Genitore."
+msgstr "No children yet: add one from the Parent app."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+msgid "Attività recenti"
+msgstr "Recent activity"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_famiglia.html
+msgid "Figlio"
+msgstr "Child"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+msgid "Cosa"
+msgstr "What"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+msgid "Nessuna attività recente."
+msgstr "No recent activity."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/verifica.html
+msgid "Verifica in due passaggi"
+msgstr "Two-step verification"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/verifica.html
+msgid "Serve la verifica in due passaggi"
+msgstr "Two-step verification is required"
+
+#: eduwisp_family/templates/eduwisp_family/pannello/verifica.html
+msgid ""
+"Posizione e uso del telefono di un minore sono dati delicati: per vederli "
+"attiva prima la verifica in due passaggi."
+msgstr ""
+"A minor's location and phone use are sensitive data: to see them, first turn"
+" on two-step verification."
+
+#: eduwisp_family/templates/eduwisp_family/pannello/verifica.html
+msgid "Attivala ora"
+msgstr "Turn it on now"
+
+#: eduwisp_family/templates/eduwisp_family/registrati.html
+msgid "Registrati"
+msgstr "Sign up"
+
+#: eduwisp_family/templates/eduwisp_family/registrati.html
+msgid "Registrati come genitore"
+msgstr "Sign up as a parent"
+
+#: eduwisp_family/templates/eduwisp_family/registrati.html
+msgid ""
+"Con l'account potrai usare l'app EduWISP Famiglia per seguire i tuoi figli. "
+"Dopo la registrazione ti mandiamo un'email per confermare l'indirizzo; poi "
+"un amministratore approva la richiesta."
+msgstr ""
+"With the account you can use the EduWISP Family app to look after your "
+"children. After you sign up we send you an email to confirm the address; "
+"then an administrator approves the request."
+
+#: eduwisp_family/templates/eduwisp_family/registrati.html
+msgid "Serve questa dichiarazione per registrarti."
+msgstr "This declaration is required to sign up."
+
+#: eduwisp_family/templates/eduwisp_family/registrati.html
+msgid ""
+"Ci servono solo nome ed email. Se la conferma non arriva entro 48 ore, la "
+"richiesta si cancella da sola."
+msgstr ""
+"We only need your name and email. If the confirmation does not arrive within"
+" 48 hours, the request deletes itself."
+
+#: eduwisp_family/templates/eduwisp_family/registrati_conferma.html
+msgid "Conferma l'indirizzo"
+msgstr "Confirm the address"
+
+#: eduwisp_family/templates/eduwisp_family/registrati_conferma.html
+msgid "Link non valido"
+msgstr "Invalid link"
+
+#: eduwisp_family/templates/eduwisp_family/registrati_conferma.html
+msgid ""
+"Il link è scaduto o è già stato usato. Se non hai ancora confermato, "
+"registrati di nuovo."
+msgstr ""
+"The link has expired or has already been used. If you have not confirmed "
+"yet, sign up again."
+
+#: eduwisp_family/templates/eduwisp_family/registrati_conferma.html
+msgid "Indirizzo confermato"
+msgstr "Address confirmed"
+
+#: eduwisp_family/templates/eduwisp_family/registrati_conferma.html
+msgid ""
+"Grazie. Ora un amministratore deve approvare la registrazione: quando "
+"succede ricevi un'email e puoi accedere dall'app EduWISP Famiglia."
+msgstr ""
+"Thank you. Now an administrator must approve the registration: when that "
+"happens you receive an email and can sign in from the EduWISP Family app."
+
+#: eduwisp_family/templates/eduwisp_family/registrati_conferma.html
+msgid "Premi il pulsante per confermare il tuo indirizzo email."
+msgstr "Press the button to confirm your email address."
+
+#: eduwisp_family/templates/eduwisp_family/registrati_conferma.html
+msgid "Confermo"
+msgstr "Confirm"
+
+#: eduwisp_family/templates/eduwisp_family/registrati_inviata.html
+msgid "Controlla la posta"
+msgstr "Check your email"
+
+#: eduwisp_family/templates/eduwisp_family/registrati_inviata.html
+msgid ""
+"Ambiente di prova: invece di spedire l'email, ti mostriamo qui il link di "
+"conferma."
+msgstr ""
+"Test environment: instead of sending the email, we show you the confirmation"
+" link here."
+
+#: eduwisp_family/templates/eduwisp_family/registrati_inviata.html
+#, python-format
+msgid ""
+"Se l'indirizzo <strong>%(email)s</strong> può essere registrato, riceverai "
+"un'email con il link per confermarlo. Il link vale 48 ore."
+msgstr ""
+"If the address <strong>%(email)s</strong> can be registered, you will "
+"receive an email with the link to confirm it. The link is valid for 48 "
+"hours."
+
+#: eduwisp_family/templates/eduwisp_family/registrati_inviata.html
+msgid "Non la trovi? Guarda anche nella posta indesiderata."
+msgstr "Can't find it? Also check your spam folder."
+
+#: eduwisp_family/views.py
+msgid "Data di nascita non valida (AAAA-MM-GG)."
+msgstr "Invalid date of birth (YYYY-MM-DD)."
+
+#: eduwisp_family/views.py
+msgid "Minuti: 0 per bloccare, null per lasciarla libera."
+msgstr "Minutes: 0 to block, null to leave it free."
+
+#: eduwisp_portal/accesso.py
+msgid "Troppi codici sbagliati: riprova tra 15 minuti."
+msgstr "Too many wrong codes: try again in 15 minutes."
+
+#: eduwisp_portal/accesso.py
+#| msgid "Codice non valido o scaduto."
+msgid "Codice non corretto."
+msgstr "Incorrect code."
+
+#: eduwisp_portal/albero.py eduwisp_portal/templates/eduwisp_portal/base.html
+#| msgid "Richieste"
+msgid "Richieste di app"
+msgstr "App requests"
+
+#: eduwisp_portal/albero.py
+msgid "Planimetrie"
+msgstr "Floor plans"
+
+#: eduwisp_portal/albero.py
+#: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "Studenti"
+msgstr "Students"
+
+#: eduwisp_portal/albero.py
+msgid "Segnalazioni"
+msgstr "Reports"
+
+#: eduwisp_portal/segnalazioni.py
+msgid "Scegli il tipo di segnalazione."
+msgstr "Choose the type of report."
+
+#: eduwisp_portal/segnalazioni.py
+msgid "Scegli il docente."
+msgstr "Choose the teacher."
+
+#: eduwisp_portal/segnalazioni.py
+msgid "Scrivi cosa è successo."
+msgstr "Write what happened."
+
+#: eduwisp_portal/segnalazioni.py
+#| msgid "Minuti non validi."
+msgid "Dati non validi."
+msgstr "Invalid data."
+
+#: eduwisp_portal/segnalazioni.py
+msgid "Segnalazione inviata alla scuola."
+msgstr "Report sent to the school."
+
+#: eduwisp_portal/templates/eduwisp_portal/_dispositivo.html
+msgid "stato sconosciuto"
+msgstr "unknown status"
+
+#: eduwisp_portal/templates/eduwisp_portal/_dispositivo.html
+msgid "conforme"
+msgstr "compliant"
+
+#: eduwisp_portal/templates/eduwisp_portal/_dispositivo.html
+msgid "non conforme"
+msgstr "not compliant"
+
+#: eduwisp_portal/templates/eduwisp_portal/_dispositivo.html
+#, python-format
+#| msgid "Ultimo contatto"
+msgid "ultimo contatto %(tempo)s fa"
+msgstr "last contact %(tempo)s ago"
+
+#: eduwisp_portal/templates/eduwisp_portal/_dispositivo.html
+msgid "mai collegato"
+msgstr "never connected"
+
+#: eduwisp_portal/templates/eduwisp_portal/accedi.html
+msgid "Accedi a EduWISP"
+msgstr "Sign in to EduWISP"
+
+#: eduwisp_portal/templates/eduwisp_portal/accedi.html
+msgid ""
+"Ambiente di prova con soli dati fittizi: accedi con utente "
+"<strong>demo</strong> e password <strong>demo</strong>. L'account è in sola "
+"lettura; dal menu «Vedi come» puoi guardare l'interfaccia come dirigente, "
+"docente o famiglia."
+msgstr ""
+"Test environment with sample data only: sign in with user "
+"<strong>demo</strong> and password <strong>demo</strong>. The account is "
+"read only; from the “View as” menu you can see the interface as a head "
+"teacher, teacher or family."
+
+#: eduwisp_portal/templates/eduwisp_portal/accedi.html
+#| msgid "Le due password non coincidono."
+msgid "Nome utente o password non corretti."
+msgstr "Incorrect username or password."
+
+#: eduwisp_portal/templates/eduwisp_portal/accedi.html
+#| msgid "Nome utente o email"
+msgid "Nome utente"
+msgstr "Username"
+
+#: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
+msgid "Codice di verifica"
+msgstr "Verification code"
+
+#: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
+msgid "Torna all'accesso"
+msgstr "Back to sign in"
+
+#: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
+msgid ""
+"Apri la tua app di autenticazione e scrivi il codice di 6 cifre di EduWISP. "
+"Se non hai il telefono, usa uno dei codici di recupero."
+msgstr ""
+"Open your authenticator app and enter EduWISP's 6-digit code. If you don't "
+"have your phone, use one of the recovery codes."
+
+#: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
+msgid "Codice"
+msgstr "Code"
+
+#: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
+msgid "Verifica"
+msgstr "Verify"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
+#, python-format
+msgid "Ricerca: «%(q)s»"
+msgstr "Search: “%(q)s”"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
+msgid "Ricerca"
+msgstr "Search"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
+msgid "Scrivi almeno due lettere nella casella in alto."
+msgstr "Type at least two letters in the box at the top."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#, python-format
+msgid "Classe %(anno)sª %(sezione)s"
+msgstr "Class %(anno)s%(sezione)s"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#, python-format
+msgid "Classe %(sezione)s"
+msgstr "Class %(sezione)s"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+#| msgid "Nessun numero."
+msgid "Nessuno studente."
+msgstr "No students."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "Classi"
+msgstr "Classes"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#| msgid "Nessun avviso."
+msgid "Nessuna classe."
+msgstr "No classes."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
+#| msgid "Nessun dispositivo collegato."
+msgid "Nessun dispositivo."
+msgstr "No devices."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_cerca.html
+msgid "La ricerca mostra solo quello che puoi già vedere."
+msgstr "The search only shows what you can already see."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Studente"
+msgstr "Student"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+#| msgid "App sempre consentite"
+msgid "App consentite"
+msgstr "Allowed apps"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+#| msgid "Il nome è obbligatorio."
+msgid "obbligatoria"
+msgstr "required"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+msgid "Nessuna app indicata dalla scuola."
+msgstr "No apps set by the school."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+#| msgid "Bloccata"
+msgid "Sbloccate ora"
+msgstr "Unlocked now"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+#| msgid "alle"
+msgid "Fino alle"
+msgstr "Until"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+msgid "Da"
+msgstr "By"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+#| msgid "Bloccata"
+msgid "Blocca ora"
+msgstr "Block now"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+msgid "Sblocca per la lezione"
+msgstr "Unlock for the lesson"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+msgid "scegli un'app"
+msgstr "choose an app"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+#| msgid "Aperto"
+msgid "per"
+msgstr "for"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+msgid "quanto tempo?"
+msgstr "how long?"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+#| msgid "Bloccata"
+msgid "Sblocca"
+msgstr "Unlock"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_classe.html
+msgid ""
+"Vale solo per i tablet di questa classe, si chiude da solo alla scadenza ed "
+"è registrato."
+msgstr ""
+"It only applies to this class's tablets, ends by itself when time is up and "
+"is recorded."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_famiglia.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Classe"
+msgstr "Class"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
+msgid "Non conforme"
+msgstr "Not compliant"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
+#| msgid "Ultimo contatto"
+msgid "Senza contatto"
+msgstr "No contact"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
+#| msgid "Confermo"
+msgid "Conforme"
+msgstr "Compliant"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
+msgid "mai"
+msgstr "never"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_famiglia.html
+msgid "Solo i figli a cui sei collegato in questo istituto."
+msgstr "Only the children you are linked to in this school."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_famiglia.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "Relazione"
+msgstr "Relationship"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_famiglia.html
+#| msgid "Dispositivi"
+msgid "Dispositivi affidati"
+msgstr "Devices on loan"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_famiglia.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "(referente)"
+msgstr "(main contact)"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_famiglia.html
+msgid ""
+"Nessuno studente collegato al tuo account. Se pensi sia un errore, rivolgiti"
+" alla segreteria."
+msgstr ""
+"No student linked to your account. If you think this is a mistake, contact "
+"the school office."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_famiglia.html
+msgid ""
+"È maggiorenne: i suoi dati si vedono solo se lo consente dal proprio tablet."
+msgstr ""
+"They are of age: their data is shown only if they allow it from their own "
+"tablet."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "Dispositivi della scuola affidati"
+msgstr "School devices on loan"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid ""
+"Nessun dispositivo personale: in classe si usano dispositivi condivisi."
+msgstr "No personal device: shared devices are used in class."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Chiesta il"
+msgstr "Requested on"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+msgid "Approvata"
+msgstr "Approved"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Apri"
+msgstr "Open"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "Tipo"
+msgstr "Type"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "Inviata il"
+msgstr "Sent on"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+#| msgid "Nessun avviso."
+msgid "Nessuna segnalazione."
+msgstr "No reports."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "Segnala alla scuola"
+msgstr "Report to the school"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "Che cosa vuoi segnalare?"
+msgstr "What do you want to report?"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "Bullismo o cyberbullismo"
+msgstr "Bullying or cyberbullying"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid ""
+"Arriva al referente per il bullismo, al coordinatore di classe, al dirigente"
+" e ai vicepresidi."
+msgstr ""
+"It goes to the anti-bullying contact, the class coordinator, the head "
+"teacher and the deputy heads."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "Il comportamento di un docente"
+msgstr "A teacher's behaviour"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid ""
+"Arriva al dirigente, ai vicepresidi e al coordinatore di classe. Il docente "
+"segnalato non la vede."
+msgstr ""
+"It goes to the head teacher, the deputy heads and the class coordinator. The"
+" reported teacher does not see it."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "Docente (solo per la segnalazione su un docente)"
+msgstr "Teacher (only for a report about a teacher)"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "Dove (facoltativo)"
+msgstr "Where (optional)"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "Da quando (facoltativo)"
+msgstr "Since when (optional)"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "Cosa è successo"
+msgstr "What happened"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid ""
+"La segnalazione non è anonima. Per approfondire, rivolgiti al dirigente."
+msgstr ""
+"The report is not anonymous. For more details, contact the head teacher."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+msgid "Invia alla scuola"
+msgstr "Send to the school"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "classi"
+msgstr "classes"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "studenti"
+msgstr "students"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "non conformi"
+msgstr "not compliant"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "docenti"
+msgstr "teachers"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#| msgid "I miei figli"
+msgid "I miei incarichi"
+msgstr "My assignments"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#, python-format
+msgid "sezione %(sezione)s (tutte le classi)"
+msgstr "section %(sezione)s (all classes)"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Nessun incarico nell'anno in corso."
+msgstr "No assignments this school year."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Plesso"
+msgstr "Site"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#, python-format
+msgid "%(n)s non conforme"
+msgid_plural "%(n)s non conformi"
+msgstr[0] "%(n)s not compliant"
+msgstr[1] "%(n)s not compliant"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#, python-format
+msgid "%(n)s senza contatto"
+msgstr "%(n)s without contact"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid ""
+"Gli SOS non si cancellano: chiusi, restano archiviati con l'esito e la firma"
+" di chi li ha chiusi. Le azioni (sto andando, chiusura) si fanno dall'app "
+"Scuola, firmate dal telefono."
+msgstr ""
+"SOS alerts are never deleted: once closed, they stay archived with the "
+"outcome and the signature of whoever closed them. Actions (on my way, "
+"closing) are done from the School app, signed by the phone."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Dove"
+msgstr "Where"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Esito"
+msgstr "Outcome"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Firma"
+msgstr "Signature"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#| msgid "posizione fuori scala."
+msgid "posizione sconosciuta"
+msgstr "unknown location"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#| msgid "attivo"
+msgid "Attivo"
+msgstr "Active"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Qualcuno sta andando"
+msgstr "Someone is on the way"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Chiuso"
+msgstr "Closed"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Valida"
+msgstr "Valid"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#| msgid "App non valida."
+msgid "Non valida"
+msgstr "Not valid"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#| msgid "Nessuno."
+msgid "Nessun SOS."
+msgstr "No SOS alerts."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#, python-format
+msgid "piano %(piano)s"
+msgstr "floor %(piano)s"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid ""
+"Nessuna planimetria per questo plesso. L'amministratore IT la carica dalle "
+"impostazioni (DXF, SVG, PDF o immagine)."
+msgstr ""
+"No floor plan for this site. The IT administrator uploads it from the "
+"settings (DXF, SVG, PDF or image)."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+#, python-format
+msgid "chiesta da %(chi)s il %(il)s"
+msgstr "requested by %(chi)s on %(il)s"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+msgid "Motivazione dello studente:"
+msgstr "Student's reason:"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+msgid "Pareri della famiglia"
+msgstr "Family's opinions"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+msgid "Favorevole"
+msgstr "In favour"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+#| msgid "Nessun numero."
+msgid "Nessun parere."
+msgstr "No opinions."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+msgid "Parere favorevole: motivazione (obbligatoria)"
+msgstr "Opinion in favour: reason (required)"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+msgid "Do parere favorevole"
+msgstr "I am in favour"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+msgid "Decisione"
+msgstr "Decision"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+msgid ""
+"Decide un docente della classe; il coordinatore e il dirigente vedono la "
+"richiesta."
+msgstr ""
+"A teacher of the class decides; the coordinator and the head teacher see the"
+" request."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+msgid "Motivazione (obbligatoria, la vede anche lo studente)"
+msgstr "Reason (required, the student sees it too)"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+msgid "Approva per questo studente"
+msgstr "Approve for this student"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+msgid "Respingi"
+msgstr "Reject"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+msgid "Respinta"
+msgstr "Rejected"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+#, python-format
+msgid "da %(chi)s"
+msgstr "by %(chi)s"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
+#, python-format
+#| msgid "Aggiornata il %(il)s"
+msgid "il %(il)s"
+msgstr "on %(il)s"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#| msgid "Collega un nuovo dispositivo"
+msgid "Cerca studente, classe o dispositivo"
+msgstr "Search for a student, class or device"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#| msgid "Collega un nuovo dispositivo"
+msgid "Cerca studente, classe, dispositivo"
+msgstr "Search student, class, device"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "Ruolo"
+msgstr "Role"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#: eduwisp_portal/templates/eduwisp_portal/base.html eduwisp_portal/vista.py
+msgid "Vicepreside"
+msgstr "Deputy head"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "Amministrazione"
+msgstr "Administration"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#, python-format
+msgid "Stai vedendo come %(chi)s: sola lettura, accesso registrato."
+msgstr "You are viewing as %(chi)s: read only, access recorded."
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+msgid "Istituto"
+msgstr "School"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+msgid "Chi"
+msgstr "Who"
+
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+msgid "Su"
+msgstr "On"
+
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "Amministrazione della piattaforma"
+msgstr "Platform administration"
+
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid ""
+"Visibile solo agli amministratori di sistema. Tutti gli istituti e tutte le "
+"impostazioni."
+msgstr "Visible only to system administrators. All schools and all settings."
+
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "Aggiungi un istituto"
+msgstr "Add a school"
+
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "Impostazioni e dati"
+msgstr "Settings and data"
+
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "Registro delle operazioni"
+msgstr "Activity log"
+
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "Istituti"
+msgstr "Schools"
+
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+#| msgid "attivo"
+msgid "disattivato"
+msgstr "disabled"
+
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "Configura"
+msgstr "Configure"
+
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "Nessun istituto: aggiungine uno."
+msgstr "No schools: add one."
+
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "Persone"
+msgstr "People"
+
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+#, python-format
+msgid "Amministratori IT degli istituti: %(amministratori_it)s"
+msgstr "School IT administrators: %(amministratori_it)s"
+
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+msgid "Vedi come"
+msgstr "View as"
+
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid ""
+"Dal menu <strong>Vedi come</strong> in alto puoi vedere l'interfaccia come "
+"la vede un dirigente, un docente o una famiglia: <strong>in sola "
+"lettura</strong>, con l'avviso sempre visibile e la registrazione nel "
+"registro delle operazioni."
+msgstr ""
+"From the <strong>View as</strong> menu at the top you can see the interface "
+"as a head teacher, a teacher or a family sees it: <strong>read "
+"only</strong>, with the notice always visible and the access recorded in the"
+" activity log."
+
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid ""
+"Account dimostrativo <strong>in sola lettura</strong>: puoi guardare tutto, "
+"anche con «Vedi come», ma non modificare nulla."
+msgstr ""
+"Demo account, <strong>read only</strong>: you can look at everything, also "
+"with “View as”, but not change anything."
+
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "Stai vedendo come"
+msgstr "You are viewing as"
+
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+#: eduwisp_portal/templates/eduwisp_portal/sola_lettura.html
+msgid "Sola lettura"
+msgstr "Read only"
+
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+#, python-format
+msgid "accesso registrato (motivo: %(motivo)s)."
+msgstr "access recorded (reason: %(motivo)s)."
+
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "accesso registrato."
+msgstr "access recorded."
+
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "Esci dalla vista"
+msgstr "Leave the view"
+
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "Interfaccia ad albero"
+msgstr "Tree interface"
+
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "Impostazioni"
+msgstr "Settings"
+
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "Scegli"
+msgstr "Choose"
+
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+#, python-format
+#| msgid "Togli %(nome)s"
+msgid "Esci (%(nome)s)"
+msgstr "Sign out (%(nome)s)"
+
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "· Software libero con licenza"
+msgstr "· Free software licensed under"
+
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "Codice sorgente"
+msgstr "Source code"
+
+#: eduwisp_portal/templates/eduwisp_portal/nessun_ruolo.html
+#| msgid "Nessuno."
+msgid "Nessun ruolo"
+msgstr "No role"
+
+#: eduwisp_portal/templates/eduwisp_portal/nessun_ruolo.html
+msgid "Nessun ruolo assegnato"
+msgstr "No role assigned"
+
+#: eduwisp_portal/templates/eduwisp_portal/nessun_ruolo.html
+msgid ""
+"Il tuo account non ha ancora un ruolo in un istituto attivo. Rivolgiti alla "
+"segreteria della scuola."
+msgstr ""
+"Your account does not have a role in an active school yet. Contact the "
+"school office."
+
+#: eduwisp_portal/templates/eduwisp_portal/sola_lettura.html
+#| msgid "App sempre consentite"
+msgid "Operazione non consentita"
+msgstr "Operation not allowed"
+
+#: eduwisp_portal/templates/eduwisp_portal/sola_lettura.html
+msgid ""
+"Questo account è in sola lettura: puoi guardare tutto, ma nessuna modifica è"
+" possibile."
+msgstr ""
+"This account is read only: you can look at everything, but no change is "
+"possible."
+
+#: eduwisp_portal/templates/eduwisp_portal/sola_lettura.html
+msgid ""
+"Durante il «vedi come» puoi solo guardare: nessuna modifica è possibile. "
+"Esci dalla vista per tornare al tuo account."
+msgstr ""
+"During “view as” you can only look: no change is possible. Leave the view to"
+" go back to your account."
+
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+#, python-format
+msgid "Vedi come: %(ruolo_label)s"
+msgstr "View as: %(ruolo_label)s"
+
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+msgid ""
+"Vedrai l'interfaccia di questa persona in <strong>sola lettura</strong>. "
+"Inizio e fine vengono registrati."
+msgstr ""
+"You will see this person's interface <strong>read only</strong>. Start and "
+"end are recorded."
+
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+msgid "tutti"
+msgstr "all"
+
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+msgid "Cerca"
+msgstr "Search"
+
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+msgid "nome o cognome"
+msgstr "first or last name"
+
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+#| msgid "Filtro web"
+msgid "Filtra"
+msgstr "Filter"
+
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+#, python-format
+msgid "Persona (%(totale)s, mostrate le prime %(mostrate)s: usa la ricerca)"
+msgstr "Person (%(totale)s, first %(mostrate)s shown: use the search)"
+
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+#, python-format
+msgid "Persona (%(totale)s)"
+msgstr "Person (%(totale)s)"
+
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+#| msgid "attivo"
+msgid "Motivo"
+msgstr "Reason"
+
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+msgid "(facoltativo nell'ambiente di prova)"
+msgstr "(optional in the test environment)"
+
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+msgid "per esempio: richiesta di assistenza n. 123"
+msgstr "for example: support request no. 123"
+
+#: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
+msgid "Vedi come questa persona"
+msgstr "View as this person"
+
+#: eduwisp_portal/views.py
+msgid "Scegli una persona."
+msgstr "Choose a person."
+
+#: eduwisp_portal/views.py
+msgid "Indica il motivo: i dati sono reali e l'accesso viene registrato."
+msgstr "Give the reason: the data is real and the access is recorded."
+
+#: eduwisp_portal/views.py
+msgid "Scegli un'app e una durata."
+msgstr "Choose an app and a duration."
+
+#: eduwisp_portal/views.py
+msgid "Decisione registrata."
+msgstr "Decision recorded."
+
+#: eduwisp_portal/views.py
+msgid "Parere registrato."
+msgstr "Opinion recorded."
+
+#: eduwisp_portal/views.py
+msgid "Operazione non consentita."
+msgstr "Operation not allowed."
+
+#: eduwisp_portal/vista.py
+msgid "Dirigente (preside)"
+msgstr "Head teacher"
+
+#: eduwisp_portal/vista.py
+msgid "Docente"
+msgstr "Teacher"
+
+#: eduwisp_portal/vista.py
+#| msgid "Familiari"
+msgid "Famiglia"
+msgstr "Family"
+
+#: eduwisp_users/admin_sites.py
+msgid "Log in"
+msgstr "Log in"
