@@ -172,6 +172,11 @@ msgid "Per registrarti devi essere maggiorenne."
 msgstr ""
 
 #: eduwisp_family/registrazione_web.py
+#, python-format
+msgid "Il codice fiscale indica come luogo di nascita %(luogo)s."
+msgstr ""
+
+#: eduwisp_family/registrazione_web.py
 msgid "Le due password non coincidono."
 msgstr ""
 
