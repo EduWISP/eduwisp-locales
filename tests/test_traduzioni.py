@@ -31,13 +31,14 @@ def test_mo_aggiornati():
 
 
 @pytest.mark.parametrize("codice", [c for c, _ in eduwisp_locales.LINGUE[1:]])
-def test_lingue_offerte_complete(codice):
-    po = polib.pofile(str(Path(eduwisp_locales.cartella()) / codice / "LC_MESSAGES/django.po"))
+@pytest.mark.parametrize("dominio", ["django", "eduwisp-iso"])
+def test_lingue_offerte_complete(codice, dominio):
+    po = polib.pofile(str(Path(eduwisp_locales.cartella()) / codice / f"LC_MESSAGES/{dominio}.po"))
     mancanti = [v.msgid for v in po if not v.obsolete and (not v.translated() or v.fuzzy)]
     assert not mancanti, f"{codice}: {len(mancanti)} testi senza traduzione, es. {mancanti[:3]}"
 
 
-@pytest.mark.parametrize("po_path", aggiorna.file_po(), ids=lambda p: p.parts[-3])
+@pytest.mark.parametrize("po_path", aggiorna.file_po(), ids=lambda p: f"{p.parts[-3]}-{p.stem}")
 def test_segnaposto_uguali(po_path):
     """Una traduzione non deve perdere né inventare segnaposto: la pagina andrebbe in errore."""
     for v in polib.pofile(str(po_path)):
@@ -62,3 +63,15 @@ def test_segna_pagine_testo_su_piu_righe():
     assert m.avvolgi("Prima\nseconda") == (
         "{% blocktranslate trimmed %}Prima\nseconda{% endblocktranslate %}"
     )
+
+
+def test_segna_python_fstring_e_configurazione():
+    spec = importlib.util.spec_from_file_location(
+        "segna_python", Path(__file__).resolve().parents[1] / "strumenti" / "segna_python.py"
+    )
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    nuovo, n = m.segna('x = f"Disco da cancellare: {r[\'disco\']}"\ny = "UUID=1 / ext4\\n"\n')
+    assert n == 1
+    assert "_(\"Disco da cancellare: {disco}\").format(disco=r['disco'])" in nuovo
+    assert 'y = "UUID=1 / ext4\\n"' in nuovo

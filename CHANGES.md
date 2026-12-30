@@ -2,6 +2,7 @@
 
 ## Non rilasciato / Unreleased
 
+- Catalogo `eduwisp-iso` per l'installatore della ISO, con l'inglese completo; `segna_python.py` segna i testi dei programmi Python senza Django. *Installer catalogue with complete English.*
 - Inglese completo per il modulo della scuola. *English complete for the school module.*
 - Inglese completo per la dashboard dei server. *English complete for the server dashboard.*
 - Inglese completo per il modulo utenti. `segna_pagine.py` usa `blocktranslate trimmed` per i testi su più righe: un `{% translate %}` spezzato non viene letto da Django. *English complete for the users module; multi-line texts handled.*

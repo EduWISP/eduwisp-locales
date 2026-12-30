@@ -2878,7 +2878,6 @@ msgstr "Family"
 
 #: eduwisp_school/admin.py
 #, python-format
-#| msgid "Al massimo %(n)s luoghi."
 msgid "Al massimo %(n)s familiari con accesso attivo."
 msgstr "At most %(n)s family members with active access."
 
@@ -2891,17 +2890,14 @@ msgid "dal file (DXF)"
 msgstr "from the file (DXF)"
 
 #: eduwisp_school/admin.py
-#| msgid "Planimetrie"
 msgid "metri"
 msgstr "metres"
 
 #: eduwisp_school/admin.py
-#| msgid "Planimetrie"
 msgid "centimetri"
 msgstr "centimetres"
 
 #: eduwisp_school/admin.py
-#| msgid "Planimetrie"
 msgid "millimetri"
 msgstr "millimetres"
 
@@ -2953,7 +2949,6 @@ msgid "secondaria di secondo grado"
 msgstr "upper secondary school"
 
 #: eduwisp_school/models.py
-#| msgid "Cognome"
 msgid "nome"
 msgstr "name"
 
@@ -2966,32 +2961,26 @@ msgid "codice meccanografico"
 msgstr "school code (codice meccanografico)"
 
 #: eduwisp_school/models.py
-#| msgid "Plesso"
 msgid "plesso"
 msgstr "school building"
 
 #: eduwisp_school/models.py
-#| msgid "Plesso"
 msgid "plessi"
 msgstr "school buildings"
 
 #: eduwisp_school/models.py
-#| msgid "Indirizzo"
 msgid "indirizzo"
 msgstr "track"
 
 #: eduwisp_school/models.py
-#| msgid "Indirizzo"
 msgid "indirizzi"
 msgstr "tracks"
 
 #: eduwisp_school/models.py
-#| msgid "azione"
 msgid "sezione"
 msgstr "section"
 
 #: eduwisp_school/models.py
-#| msgid "azioni"
 msgid "sezioni"
 msgstr "sections"
 
@@ -3029,7 +3018,6 @@ msgid "La fine deve essere successiva all'inizio."
 msgstr "The end must come after the start."
 
 #: eduwisp_school/models.py
-#| msgid "in corso"
 msgid "anno di corso"
 msgstr "year of study"
 
@@ -3038,7 +3026,6 @@ msgid "vuoto per la scuola dell'infanzia"
 msgstr "empty for nursery school"
 
 #: eduwisp_school/models.py
-#| msgid "Classe"
 msgid "classe"
 msgstr "class"
 
@@ -3057,12 +3044,10 @@ msgid "codice interno della scuola"
 msgstr "internal school code"
 
 #: eduwisp_school/models.py
-#| msgid "Dove (facoltativo)"
 msgid "facoltativo"
 msgstr "optional"
 
 #: eduwisp_school/models.py
-#| msgid "Data di nascita"
 msgid "data di nascita"
 msgstr "date of birth"
 
@@ -3088,17 +3073,14 @@ msgid "scelta fatta il"
 msgstr "choice made on"
 
 #: eduwisp_school/models.py
-#| msgid "Studente"
 msgid "studente"
 msgstr "student"
 
 #: eduwisp_school/models.py
-#| msgid "Posizione"
 msgid "iscrizione"
 msgstr "enrolment"
 
 #: eduwisp_school/models.py
-#| msgid "Posizione"
 msgid "iscrizioni"
 msgstr "enrolments"
 
@@ -3119,7 +3101,6 @@ msgid "sostegno"
 msgstr "support teacher"
 
 #: eduwisp_school/models.py
-#| msgid "docenti"
 msgid "docente"
 msgstr "teacher"
 
@@ -3164,17 +3145,14 @@ msgid "affidatario"
 msgstr "foster carer"
 
 #: eduwisp_school/models.py
-#| msgid "Persone"
 msgid "persona"
 msgstr "person"
 
 #: eduwisp_school/models.py
-#| msgid "Relazione"
 msgid "relazione"
 msgstr "relationship"
 
 #: eduwisp_school/models.py
-#| msgid "(referente)"
 msgid "referente"
 msgstr "primary contact"
 
@@ -3183,7 +3161,6 @@ msgid "riceve per primo le comunicazioni"
 msgstr "receives communications first"
 
 #: eduwisp_school/models.py
-#| msgid "accesso registrato."
 msgid "accesso attivo"
 msgstr "active access"
 
@@ -3196,12 +3173,10 @@ msgid "RF-020"
 msgstr "RF-020"
 
 #: eduwisp_school/models.py
-#| msgid "Familiari"
 msgid "familiare"
 msgstr "family member"
 
 #: eduwisp_school/models.py
-#| msgid "Familiari"
 msgid "familiari"
 msgstr "family members"
 
@@ -3251,17 +3226,14 @@ msgid "altezza (m)"
 msgstr "height (m)"
 
 #: eduwisp_school/models.py
-#| msgid "non impostata"
 msgid "importata il"
 msgstr "imported on"
 
 #: eduwisp_school/models.py
-#| msgid "Planimetrie"
 msgid "planimetria"
 msgstr "floor plan"
 
 #: eduwisp_school/models.py
-#| msgid "Planimetrie"
 msgid "planimetrie"
 msgstr "floor plans"
 
@@ -3382,7 +3354,6 @@ msgid "modello"
 msgstr "model"
 
 #: eduwisp_school/models.py
-#| msgid "reinstallazioni"
 msgid "installato il"
 msgstr "installed on"
 

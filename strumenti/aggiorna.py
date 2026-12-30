@@ -38,8 +38,13 @@ MODULI = [
 ]
 
 
+# Installatore della ISO (non Django): un catalogo a parte, dominio «eduwisp-iso».
+ISO = ("eduwisp-family-iso", "eduwisp-installer")
+DOMINIO_ISO = "eduwisp-iso"
+
+
 def file_po():
-    return sorted(Path(eduwisp_locales.cartella()).glob("*/LC_MESSAGES/django.po"))
+    return sorted(Path(eduwisp_locales.cartella()).glob("*/LC_MESSAGES/*.po"))
 
 
 def compila(po_path):
@@ -100,8 +105,38 @@ def estrai(radice):
             )
         finally:
             os.chdir(prima)
+    estrai_iso(radice)
     intestazioni()
     solo_mo()
+
+
+def estrai_iso(radice):
+    """Testi dell'installatore con xgettext (_(…) in Python), uniti ai .po di ogni lingua."""
+    import subprocess
+
+    import polib
+
+    cartella = radice.joinpath(*ISO)
+    sorgenti = sorted(str(p) for p in cartella.glob("*.py"))
+    if not sorgenti:
+        print(f"manca {cartella}: saltato")
+        return
+    with tempfile.TemporaryDirectory() as lavoro:
+        pot = Path(lavoro) / "iso.pot"
+        subprocess.run(
+            ["xgettext", "--language=Python", "--keyword=_", "--from-code=UTF-8", "--add-location=file",
+             "-o", str(pot), *[os.path.relpath(p, radice) for p in sorgenti]],
+            check=True,
+            cwd=radice,
+        )
+        modello = polib.pofile(str(pot))
+    for lingua in eduwisp_locales.TUTTE:
+        percorso = Path(eduwisp_locales.cartella()) / lingua / "LC_MESSAGES" / f"{DOMINIO_ISO}.po"
+        percorso.parent.mkdir(parents=True, exist_ok=True)
+        po = polib.pofile(str(percorso)) if percorso.exists() else polib.POFile()
+        po.merge(modello)
+        po[:] = [v for v in po if not v.obsolete]
+        po.save(str(percorso))
 
 
 def intestazioni():
