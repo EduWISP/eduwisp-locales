@@ -14,6 +14,949 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#: eduwisp_dashboard/gestione.py eduwisp_dashboard/ripristino.py
+msgid "il server non ha risposto in tempo"
+msgstr "the server did not answer in time"
+
+#: eduwisp_dashboard/gestione.py
+msgid "funzione non prevista su questo server"
+msgstr "function not available on this server"
+
+#: eduwisp_dashboard/gestione.py eduwisp_dashboard/reinstalla.py
+#: eduwisp_dashboard/ripristino.py
+msgid "risposta del server non valida"
+msgstr "invalid answer from the server"
+
+#: eduwisp_dashboard/gestione.py
+msgid "operazione non riuscita"
+msgstr "operation failed"
+
+#: eduwisp_dashboard/gestione.py
+msgid "nome del sito non valido: minuscole, cifre e _"
+msgstr "invalid site name: lower case letters, digits and _"
+
+#: eduwisp_dashboard/gestione.py
+msgid "domini non validi"
+msgstr "invalid domains"
+
+#: eduwisp_dashboard/gestione.py
+msgid "indirizzo del server di destinazione non valido"
+msgstr "invalid destination server address"
+
+#: eduwisp_dashboard/gestione.py
+msgid "porta non valida"
+msgstr "invalid port"
+
+#: eduwisp_dashboard/gestione.py
+msgid "porta fuori intervallo"
+msgstr "port out of range"
+
+#: eduwisp_dashboard/gestione.py eduwisp_dashboard/views.py
+msgid "comando non previsto"
+msgstr "unexpected command"
+
+#: eduwisp_dashboard/gestione.py
+msgid "quota non valida (per esempio 50G)"
+msgstr "invalid quota (for example 50G)"
+
+#: eduwisp_dashboard/gestione.py
+msgid "nella dashboard non c'è un server di backup"
+msgstr "there is no backup server in the dashboard"
+
+#: eduwisp_dashboard/gestione.py
+msgid "il server è già autorizzato sul backup: togli prima il vecchio accesso"
+msgstr ""
+"the server is already authorised on the backup: remove the old access first"
+
+#: eduwisp_dashboard/models.py
+msgid "server (scuola o famiglia)"
+msgstr "server (school or family)"
+
+#: eduwisp_dashboard/models.py
+msgid "backup"
+msgstr "backup"
+
+#: eduwisp_dashboard/models.py
+msgid "proxy"
+msgstr "proxy"
+
+#: eduwisp_dashboard/models.py
+msgid "server"
+msgstr "server"
+
+#: eduwisp_dashboard/models.py
+msgid "Aggiorna i pacchetti"
+msgstr "Update packages"
+
+#: eduwisp_dashboard/models.py
+msgid "Backup adesso"
+msgstr "Back up now"
+
+#: eduwisp_dashboard/models.py
+msgid "Ricarica il certificato"
+msgstr "Reload the certificate"
+
+#: eduwisp_dashboard/models.py
+msgid "azione"
+msgstr "action"
+
+#: eduwisp_dashboard/models.py
+msgid "azioni"
+msgstr "actions"
+
+#: eduwisp_dashboard/models.py
+msgid "lettura dello stato"
+msgstr "status reading"
+
+#: eduwisp_dashboard/models.py
+msgid "letture dello stato"
+msgstr "status readings"
+
+#: eduwisp_dashboard/models.py
+msgid "in attesa"
+msgstr "waiting"
+
+#: eduwisp_dashboard/models.py
+msgid "annullata"
+msgstr "cancelled"
+
+#: eduwisp_dashboard/models.py
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "in corso"
+msgstr "in progress"
+
+#: eduwisp_dashboard/models.py
+msgid "avviata"
+msgstr "started"
+
+#: eduwisp_dashboard/models.py
+msgid "errore"
+msgstr "error"
+
+#: eduwisp_dashboard/models.py
+msgid "reinstallazione"
+msgstr "reinstallation"
+
+#: eduwisp_dashboard/models.py
+msgid "reinstallazioni"
+msgstr "reinstallations"
+
+#: eduwisp_dashboard/models.py
+msgid "ripristino"
+msgstr "restore"
+
+#: eduwisp_dashboard/models.py
+msgid "ripristini"
+msgstr "restores"
+
+#: eduwisp_dashboard/reinstalla.py
+msgid "ISO non disponibile"
+msgstr "ISO not available"
+
+#: eduwisp_dashboard/reinstalla.py
+msgid "la firma della ISO non è quella dei rilasci di EduWISP"
+msgstr "the ISO signature is not the one of EduWISP releases"
+
+#: eduwisp_dashboard/reinstalla.py
+msgid "file delle risposte troppo grande"
+msgstr "answer file too large"
+
+#: eduwisp_dashboard/reinstalla.py
+msgid "il file delle risposte non è JSON valido"
+msgstr "the answer file is not valid JSON"
+
+#: eduwisp_dashboard/reinstalla.py
+msgid ""
+"serve il file eduwisp.json della chiavetta, con le macchine e i loro MAC"
+msgstr ""
+"the eduwisp.json file from the USB stick is needed, with the machines and "
+"their MAC addresses"
+
+#: eduwisp_dashboard/reinstalla.py
+msgid "manca la chiave di reinstallazione sulla dashboard"
+msgstr "the reinstallation key is missing on the dashboard"
+
+#: eduwisp_dashboard/reinstalla.py
+msgid "la chiave di reinstallazione deve essere cifrata con una password"
+msgstr "the reinstallation key must be encrypted with a password"
+
+#: eduwisp_dashboard/reinstalla.py
+msgid "password della chiave di reinstallazione sbagliata"
+msgstr "wrong password for the reinstallation key"
+
+#: eduwisp_dashboard/reinstalla.py
+msgid "l'amministratore non ha un indirizzo email: l'avviso è obbligatorio"
+msgstr "the administrator has no email address: the notice is mandatory"
+
+#: eduwisp_dashboard/reinstalla.py
+#, python-format
+msgid "email di avviso non inviata (%(tipo)s)"
+msgstr "notice email not sent (%(tipo)s)"
+
+#: eduwisp_dashboard/reinstalla.py
+msgid "il server di backup non si reinstalla dalla dashboard"
+msgstr "the backup server cannot be reinstalled from the dashboard"
+
+#: eduwisp_dashboard/reinstalla.py
+msgid "c'è già una reinstallazione in corso per questo server"
+msgstr "a reinstallation is already in progress for this server"
+
+#: eduwisp_dashboard/reinstalla.py
+msgid "la reinstallazione non è più annullabile"
+msgstr "the reinstallation can no longer be cancelled"
+
+#: eduwisp_dashboard/reinstalla.py
+msgid "chiave sbloccata non più disponibile (la dashboard si è riavviata?)"
+msgstr "unlocked key no longer available (did the dashboard restart?)"
+
+#: eduwisp_dashboard/ripristino.py
+msgid "server non raggiungibile"
+msgstr "server not reachable"
+
+#: eduwisp_dashboard/ripristino.py
+msgid "questo server non ha dati da ripristinare"
+msgstr "this server has no data to restore"
+
+#: eduwisp_dashboard/ripristino.py
+msgid "c'è già un ripristino in corso per questo server"
+msgstr "a restore is already in progress for this server"
+
+#: eduwisp_dashboard/ripristino.py
+msgid "c'è una reinstallazione in corso per questo server"
+msgstr "a reinstallation is in progress for this server"
+
+#: eduwisp_dashboard/ripristino.py
+msgid "backup non presente nell'archivio del server"
+msgstr "backup not found in the server's archive"
+
+#: eduwisp_dashboard/ripristino.py
+msgid "il ripristino non è più annullabile"
+msgstr "the restore can no longer be cancelled"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_conferma.html
+#, python-format
+msgid "Conferma: %(azione)s su %(nome)s"
+msgstr "Confirm: %(azione)s on %(nome)s"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_conferma.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid "Annulla"
+msgstr "Cancel"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_lingua.html
+#: eduwisp_family/templates/eduwisp_family/_lingua.html
+#: eduwisp_portal/templates/eduwisp_portal/_lingua.html
+msgid "Lingua"
+msgstr "Language"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_lingua.html
+#: eduwisp_family/templates/eduwisp_family/_lingua.html
+#: eduwisp_portal/templates/eduwisp_portal/_lingua.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "Cambia"
+msgstr "Change"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+#, python-format
+msgid "Reinstalla %(nome)s"
+msgstr "Reinstall %(nome)s"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+msgid ""
+"Il disco del server viene cancellato e il sistema reinstallato da zero con "
+"la ISO scelta. I dati non salvati sul server di backup si perdono."
+msgstr ""
+"The server's disk is erased and the system is reinstalled from scratch with "
+"the chosen ISO. Data not saved on the backup server is lost."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+#, python-format
+msgid ""
+"Parte fra %(minuti)s minuti; fino ad allora si annulla dalla scheda Azioni. "
+"Ti arriva un'email."
+msgstr ""
+"It starts in %(minuti)s minutes; until then it can be cancelled from the "
+"Actions tab. You will get an email."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+msgid ""
+"Il server deve essere acceso e raggiungibile: verifica di nuovo la firma "
+"della ISO e si riavvia una volta sola nell'installatore automatico."
+msgstr ""
+"The server must be on and reachable: it checks the ISO signature again and "
+"restarts once into the automatic installer."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+msgid "Se è spento o non si avvia, serve la chiavetta sul posto."
+msgstr "If it is off or doesn't start, the USB stick is needed on site."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+#, python-format
+msgid "Non programmata: %(errore)s."
+msgstr "Not scheduled: %(errore)s."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+msgid ""
+"Nessuna ISO firmata nella cartella della dashboard: copia lì <code>eduwisp-"
+"amd64.iso</code> con il suo <code>.asc</code>."
+msgstr ""
+"No signed ISO in the dashboard folder: copy <code>eduwisp-amd64.iso</code> "
+"there with its <code>.asc</code>."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+msgid "ISO firmata"
+msgstr "Signed ISO"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+msgid "File delle risposte della chiavetta (<code>eduwisp.json</code>)"
+msgstr "Answer file from the USB stick (<code>eduwisp.json</code>)"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Scrivi il nome del server:"
+msgstr "Type the server name:"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+msgid "Codice di verifica in due passaggi"
+msgstr "Two-step verification code"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+msgid "Password della chiave di reinstallazione"
+msgstr "Reinstallation key password"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+msgid "Programma la reinstallazione"
+msgstr "Schedule the reinstallation"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_riepilogo.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/base.html
+msgid "Tutti i server"
+msgstr "All servers"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_riepilogo.html
+msgid "Leggi lo stato adesso"
+msgstr "Read status now"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_riepilogo.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/base.html
+msgid "Server"
+msgstr "Server"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_riepilogo.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+msgid "Ruolo"
+msgstr "Role"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_riepilogo.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
+msgid "Stato"
+msgstr "Status"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_riepilogo.html
+msgid "Ultima lettura"
+msgstr "Last reading"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_riepilogo.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Tutto a posto"
+msgstr "All good"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_riepilogo.html
+msgid ""
+"Nessun server. Si aggiungono dalle impostazioni o con il playbook della "
+"dashboard."
+msgstr ""
+"No servers. Add them from the settings or with the dashboard playbook."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_riepilogo.html
+msgid ""
+"La dashboard legge lo stato con una chiave che sui server può lanciare solo "
+"il comando di stato. Le azioni sono nella scheda Azioni di ogni server, "
+"ognuna con la sua chiave e una conferma."
+msgstr ""
+"The dashboard reads the status with a key that on the servers can only run "
+"the status command. Actions are in each server's Actions tab, each with its "
+"own key and a confirmation."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+#, python-format
+msgid "Ripristina %(nome)s"
+msgstr "Restore %(nome)s"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+msgid ""
+"I dati di adesso (database, file caricati, chiavi dell'istanza) vengono "
+"sostituiti da quelli del backup scelto. Quello che è cambiato dopo il backup"
+" si perde."
+msgstr ""
+"Current data (database, uploaded files, instance keys) is replaced by the "
+"chosen backup. Whatever changed after the backup is lost."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+msgid ""
+"Prima di cominciare il server salva una copia dello stato attuale; se il "
+"ripristino non riesce, ci torna da solo."
+msgstr ""
+"Before starting, the server saves a copy of its current state; if the "
+"restore fails, it goes back to it by itself."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+msgid ""
+"Durante il ripristino il sito mostra la pagina di manutenzione (di solito "
+"meno di un minuto)."
+msgstr ""
+"During the restore the site shows the maintenance page (usually less than a "
+"minute)."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+#, python-format
+msgid "Non programmato: %(errore)s."
+msgstr "Not scheduled: %(errore)s."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+msgid ""
+"Nessun backup da scegliere: il server non ha risposto o il suo archivio è "
+"vuoto."
+msgstr ""
+"No backup to choose: the server did not answer or its archive is empty."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+msgid "Backup da ripristinare (dal più recente)"
+msgstr "Backup to restore (newest first)"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+msgid "Programma il ripristino"
+msgstr "Schedule the restore"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid ""
+"Ogni azione chiede una conferma e resta scritta nel registro. Le azioni "
+"verdi non cancellano dati; ripristino e reinstallazione chiedono conferme in"
+" più."
+msgstr ""
+"Every action asks for confirmation and is written to the log. Green actions "
+"delete no data; restore and reinstallation ask for extra confirmations."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Ripristina da un backup…"
+msgstr "Restore from a backup…"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Reinstalla il server…"
+msgstr "Reinstall the server…"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#, python-format
+msgid "Ripristino dal backup %(backup)s alle %(ora)s, chiesto da %(chi)s."
+msgstr "Restore from backup %(backup)s at %(ora)s, requested by %(chi)s."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Annulla il ripristino"
+msgstr "Cancel the restore"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#, python-format
+msgid "Reinstallazione con %(iso)s alle %(ora)s, chiesta da %(chi)s."
+msgstr "Reinstallation with %(iso)s at %(ora)s, requested by %(chi)s."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Annulla la reinstallazione"
+msgstr "Cancel the reinstallation"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Ultimo ripristino:"
+msgstr "Last restore:"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "riuscito"
+msgstr "succeeded"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Ultimo aggiornamento dei pacchetti:"
+msgstr "Last package update:"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Azioni fatte"
+msgstr "Actions done"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
+#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+msgid "Quando"
+msgstr "When"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Azione"
+msgstr "Action"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+msgid "Chi"
+msgstr "Who"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Esito"
+msgstr "Outcome"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Nessuna azione su questo server."
+msgstr "No actions on this server."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Reinstallazioni"
+msgstr "Reinstallations"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+msgid "Chiesta il"
+msgstr "Requested on"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Ripristini"
+msgstr "Restores"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Chiesto il"
+msgstr "Requested on"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Backup"
+msgstr "Backup"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid ""
+"Le stesse funzioni del pannello di gestione del server, da qui. Ogni "
+"modifica chiede il codice di verifica e resta scritta nel registro e nei log"
+" di sicurezza."
+msgstr ""
+"The same functions as the server's management panel, from here. Every change"
+" asks for the verification code and is written to the log and the security "
+"logs."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#, python-format
+msgid "Non fatto: %(errore)s."
+msgstr "Not done: %(errore)s."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Siti pubblicati dal proxy"
+msgstr "Sites published by the proxy"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#: eduwisp_family/registrazione_web.py
+#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
+msgid "Nome"
+msgstr "Name"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Domini"
+msgstr "Domains"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Server di destinazione"
+msgstr "Destination server"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Togli…"
+msgstr "Remove…"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Scrivi il nome del sito:"
+msgstr "Type the site name:"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
+#: eduwisp_users/templates/eduwisp_users/accedi_codice.html
+msgid "Codice di verifica"
+msgstr "Verification code"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Togli il sito"
+msgstr "Remove the site"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Elenco non disponibile."
+msgstr "List not available."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Nessun sito pubblicato."
+msgstr "No published sites."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Aggiungi un sito"
+msgstr "Add a site"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Nome (minuscole, cifre, _)"
+msgstr "Name (lower case, digits, _)"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Domini (separati da spazi)"
+msgstr "Domains (separated by spaces)"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Indirizzo del server di destinazione"
+msgstr "Destination server address"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Porta"
+msgstr "Port"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Aggiungi il sito"
+msgstr "Add the site"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Server autorizzati sul backup"
+msgstr "Servers authorised on the backup"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid ""
+"Ogni server può solo aggiungere backup al proprio archivio e mandare i log "
+"di sicurezza. Per collegarne uno nuovo, apri la sua scheda Gestione."
+msgstr ""
+"Each server can only add backups to its own archive and send security logs. "
+"To link a new one, open its Management tab."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Indirizzo"
+msgstr "Address"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Quota"
+msgstr "Quota"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Aggiunto da"
+msgstr "Added by"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "dashboard"
+msgstr "dashboard"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Togli l'accesso…"
+msgstr "Remove access…"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid ""
+"L'archivio resta sul backup: si toglie solo la possibilità di scriverci e di"
+" mandare log."
+msgstr ""
+"The archive stays on the backup: only the ability to write to it and send "
+"logs is removed."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Togli l'accesso"
+msgstr "Remove access"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Nessun server autorizzato."
+msgstr "No authorised servers."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Collega al backup"
+msgstr "Link to the backup"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid ""
+"Per un server appena installato: crea sul server la chiave del backup e il "
+"certificato dei log, li autorizza sul server di backup, poi manda lì gli "
+"archivi (cifrati, in sola aggiunta) e i log di sicurezza. Parte subito un "
+"primo backup."
+msgstr ""
+"For a freshly installed server: creates the backup key and the log "
+"certificate on the server, authorises them on the backup server, then sends "
+"the archives (encrypted, append-only) and the security logs there. A first "
+"backup starts right away."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Spazio massimo sul backup"
+msgstr "Maximum space on the backup"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Certificato HTTPS"
+msgstr "HTTPS certificate"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid ""
+"Se i certificati arrivano da fuori (per esempio un certificato wildcard "
+"distribuito con Ansible), qui non serve fare niente: dopo il deposito basta "
+"«Ricarica il certificato» nella scheda Azioni."
+msgstr ""
+"If certificates come from outside (for example a wildcard certificate "
+"distributed with Ansible), nothing is needed here: after they are deployed, "
+"just use “Reload the certificate” in the Actions tab."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Rinnova ora il certificato Let's Encrypt"
+msgstr "Renew the Let's Encrypt certificate now"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Chiedi un certificato a Let's Encrypt"
+msgstr "Request a certificate from Let's Encrypt"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid ""
+"Verifica via HTTP: il sito deve essere raggiungibile da Internet sulla porta"
+" 80, anche attraverso il proxy. Può volerci qualche minuto."
+msgstr ""
+"HTTP check: the site must be reachable from the Internet on port 80, also "
+"through the proxy. It may take a few minutes."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Email per gli avvisi di scadenza"
+msgstr "Email for expiry notices"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Chiedi il certificato"
+msgstr "Request the certificate"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Stato mai letto."
+msgstr "Status never read."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#, python-format
+msgid "Non raggiungibile alla lettura del %(quando)s: %(errore)s"
+msgstr "Not reachable at the reading of %(quando)s: %(errore)s"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "da guardare"
+msgstr "needs attention"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "punteggio Lynis"
+msgstr "Lynis score"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#, python-format
+msgid "aggiornamenti (%(n)s di sicurezza)"
+msgstr "updates (%(n)s security)"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "carico"
+msgstr "load"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Versione installata"
+msgstr "Installed version"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Acceso da"
+msgstr "Up for"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#, python-format
+msgid "%(n)s giorno"
+msgid_plural "%(n)s giorni"
+msgstr[0] "%(n)s day"
+msgstr[1] "%(n)s days"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Riavvio richiesto"
+msgstr "Restart required"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Letto il"
+msgstr "Read on"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Punto"
+msgstr "Mount point"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Dimensione"
+msgstr "Size"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Usato"
+msgstr "Used"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Servizi fermi"
+msgstr "Stopped services"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Nessun servizio fermo."
+msgstr "No stopped services."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Unità"
+msgstr "Unit"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Ultima fine"
+msgstr "Last finished"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Riuscito"
+msgstr "Succeeded"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Nessuna unità di backup su questo server."
+msgstr "No backup units on this server."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Certificato"
+msgstr "Certificate"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Scade il"
+msgstr "Expires on"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Giorni"
+msgstr "Days"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Nessun certificato del sito su questo server."
+msgstr "No site certificate on this server."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/accedi.html
+#: eduwisp_family/templates/eduwisp_family/pannello/accedi.html
+#: eduwisp_portal/templates/eduwisp_portal/accedi.html
+msgid "Accedi"
+msgstr "Sign in"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/accedi.html
+#: eduwisp_family/registrazione_web.py
+#: eduwisp_family/templates/eduwisp_family/pannello/accedi.html
+msgid "Nome utente o email"
+msgstr "Username or email"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/accedi.html
+#: eduwisp_family/registrazione_web.py
+#: eduwisp_family/templates/eduwisp_family/pannello/accedi.html
+#: eduwisp_portal/templates/eduwisp_portal/accedi.html
+msgid "Password"
+msgstr "Password"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/base.html
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+msgid "Vai al contenuto"
+msgstr "Skip to content"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/base.html
+msgid "amministratore di sistema"
+msgstr "system administrator"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/base.html
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+#: eduwisp_portal/templates/eduwisp_portal/base.html
+#: eduwisp_users/templates/admin/base_site.html
+msgid "Sicurezza"
+msgstr "Security"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/base.html
+#: eduwisp_family/templates/eduwisp_family/pannello/base.html
+#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
+msgid "Esci"
+msgstr "Sign out"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/base.html
+msgid "Nessun server."
+msgstr "No servers."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/verifica.html
+#: eduwisp_family/templates/eduwisp_family/pannello/verifica.html
+msgid "Verifica in due passaggi"
+msgstr "Two-step verification"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/verifica.html
+#: eduwisp_family/templates/eduwisp_family/pannello/verifica.html
+msgid "Serve la verifica in due passaggi"
+msgstr "Two-step verification is required"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/verifica.html
+msgid ""
+"La dashboard gestisce tutti i server: si entra solo con la verifica in due "
+"passaggi attiva."
+msgstr ""
+"The dashboard manages all servers: you can only sign in with two-step "
+"verification turned on."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/verifica.html
+msgid "Attivala adesso"
+msgstr "Turn it on now"
+
+#: eduwisp_dashboard/views.py
+msgid "Stato dei server letto adesso."
+msgstr "Server status read now."
+
+#: eduwisp_dashboard/views.py
+msgid "il nome scritto non è quello del server"
+msgstr "the name typed is not the server's name"
+
+#: eduwisp_dashboard/views.py
+msgid "verifica bloccata per troppi errori"
+msgstr "verification locked after too many errors"
+
+#: eduwisp_dashboard/views.py
+msgid "codice di verifica sbagliato"
+msgstr "wrong verification code"
+
+#: eduwisp_dashboard/views.py
+msgid "manca il file delle risposte (eduwisp.json)"
+msgstr "the answer file (eduwisp.json) is missing"
+
+#: eduwisp_dashboard/views.py
+#, python-format
+msgid ""
+"Reinstallazione di %(nome)s alle %(ora)s: fino ad allora puoi annullarla qui"
+" sotto."
+msgstr ""
+"Reinstallation of %(nome)s at %(ora)s: until then you can cancel it below."
+
+#: eduwisp_dashboard/views.py
+#, python-format
+msgid "Reinstallazione di %(nome)s annullata."
+msgstr "Reinstallation of %(nome)s cancelled."
+
+#: eduwisp_dashboard/views.py
+#, python-format
+msgid ""
+"Ripristino di %(nome)s dal backup %(backup)s alle %(ora)s: fino ad allora "
+"puoi annullarlo qui sotto."
+msgstr ""
+"Restore of %(nome)s from backup %(backup)s at %(ora)s: until then you can "
+"cancel it below."
+
+#: eduwisp_dashboard/views.py
+#, python-format
+msgid "Ripristino di %(nome)s annullato."
+msgstr "Restore of %(nome)s cancelled."
+
+#: eduwisp_dashboard/views.py
+msgid "il nome scritto non è quello del sito"
+msgstr "the name typed is not the site's name"
+
+#: eduwisp_dashboard/views.py
+msgid "Fatto."
+msgstr "Done."
+
 #: eduwisp_family/codice_fiscale.py
 msgid ""
 "Il codice fiscale deve avere 16 caratteri: controlla di averlo scritto bene."
@@ -101,18 +1044,8 @@ msgstr ""
 "your registration has been approved. Sign in from the EduWISP Family app with your email address and the password you chose: the first time, the app will guide you to turn on two-step verification.\n"
 
 #: eduwisp_family/registrazione_web.py
-#: eduwisp_family/templates/eduwisp_family/pannello/_regole.html
-msgid "Nome"
-msgstr "Name"
-
-#: eduwisp_family/registrazione_web.py
 msgid "Cognome"
 msgstr "Surname"
-
-#: eduwisp_family/registrazione_web.py
-#: eduwisp_family/templates/eduwisp_family/pannello/accedi.html
-msgid "Nome utente o email"
-msgstr "Username or email"
 
 #: eduwisp_family/registrazione_web.py
 msgid ""
@@ -141,12 +1074,6 @@ msgstr "Italian tax code (codice fiscale)"
 #: eduwisp_family/registrazione_web.py
 msgid "Indirizzo email"
 msgstr "Email address"
-
-#: eduwisp_family/registrazione_web.py
-#: eduwisp_family/templates/eduwisp_family/pannello/accedi.html
-#: eduwisp_portal/templates/eduwisp_portal/accedi.html
-msgid "Password"
-msgstr "Password"
 
 #: eduwisp_family/registrazione_web.py
 msgid "Ripeti la password"
@@ -474,18 +1401,6 @@ msgstr "category: invalid."
 msgid "Troppi siti consentiti: togline qualcuno."
 msgstr "Too many allowed websites: remove some."
 
-#: eduwisp_family/templates/eduwisp_family/_lingua.html
-#: eduwisp_portal/templates/eduwisp_portal/_lingua.html
-msgid "Lingua"
-msgstr "Language"
-
-#: eduwisp_family/templates/eduwisp_family/_lingua.html
-#: eduwisp_portal/templates/eduwisp_portal/_lingua.html
-#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
-#: eduwisp_portal/templates/eduwisp_portal/base.html
-msgid "Cambia"
-msgstr "Change"
-
 #: eduwisp_family/templates/eduwisp_family/pannello/_app.html
 msgid "Bloccata"
 msgstr "Blocked"
@@ -531,16 +1446,6 @@ msgstr ""
 #: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
 msgid "Dispositivo"
 msgstr "Device"
-
-#: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
-#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
-#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
-#: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
-#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
-#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
-#: eduwisp_portal/templates/eduwisp_portal/amministrazione.html
-msgid "Stato"
-msgstr "Status"
 
 #: eduwisp_family/templates/eduwisp_family/pannello/_dispositivi.html
 #: eduwisp_portal/templates/eduwisp_portal/albero/_dispositivi.html
@@ -790,14 +1695,6 @@ msgid "Aggiungi"
 msgstr "Add"
 
 #: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
-#: eduwisp_family/templates/eduwisp_family/pannello/_siti.html
-#: eduwisp_family/templates/eduwisp_family/pannello/base.html
-#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
-#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
-msgid "Quando"
-msgstr "When"
-
-#: eduwisp_family/templates/eduwisp_family/pannello/_richieste.html
 msgid "Cosa chiede"
 msgstr "What is asked"
 
@@ -1007,28 +1904,6 @@ msgstr ""
 "You don't follow any child yet. Add one from the Parent app, then come back "
 "here."
 
-#: eduwisp_family/templates/eduwisp_family/pannello/accedi.html
-#: eduwisp_portal/templates/eduwisp_portal/accedi.html
-msgid "Accedi"
-msgstr "Sign in"
-
-#: eduwisp_family/templates/eduwisp_family/pannello/base.html
-#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
-msgid "Vai al contenuto"
-msgstr "Skip to content"
-
-#: eduwisp_family/templates/eduwisp_family/pannello/base.html
-#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
-#: eduwisp_portal/templates/eduwisp_portal/base.html
-#: eduwisp_users/templates/admin/base_site.html
-msgid "Sicurezza"
-msgstr "Security"
-
-#: eduwisp_family/templates/eduwisp_family/pannello/base.html
-#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
-msgid "Esci"
-msgstr "Sign out"
-
 #: eduwisp_family/templates/eduwisp_family/pannello/base.html
 msgid "Nessun figlio ancora: aggiungilo dall'app Genitore."
 msgstr "No children yet: add one from the Parent app."
@@ -1052,14 +1927,6 @@ msgstr "What"
 #: eduwisp_portal/templates/eduwisp_portal/albero/base.html
 msgid "Nessuna attività recente."
 msgstr "No recent activity."
-
-#: eduwisp_family/templates/eduwisp_family/pannello/verifica.html
-msgid "Verifica in due passaggi"
-msgstr "Two-step verification"
-
-#: eduwisp_family/templates/eduwisp_family/pannello/verifica.html
-msgid "Serve la verifica in due passaggi"
-msgstr "Two-step verification is required"
 
 #: eduwisp_family/templates/eduwisp_family/pannello/verifica.html
 msgid ""
@@ -1271,11 +2138,6 @@ msgstr "Username"
 
 #: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
 #: eduwisp_users/templates/eduwisp_users/accedi_codice.html
-msgid "Codice di verifica"
-msgstr "Verification code"
-
-#: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
-#: eduwisp_users/templates/eduwisp_users/accedi_codice.html
 msgid "Torna all'accesso"
 msgstr "Back to sign in"
 
@@ -1479,11 +2341,6 @@ msgstr "No personal device: shared devices are used in class."
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
 #: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
-msgid "Chiesta il"
-msgstr "Requested on"
-
-#: eduwisp_portal/templates/eduwisp_portal/albero/_figlio.html
-#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
 #: eduwisp_portal/templates/eduwisp_portal/albero/_richiesta.html
 msgid "Approvata"
 msgstr "Approved"
@@ -1623,10 +2480,6 @@ msgid "Dove"
 msgstr "Where"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
-msgid "Esito"
-msgstr "Outcome"
-
-#: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
 msgid "Firma"
 msgstr "Signature"
 
@@ -1747,11 +2600,6 @@ msgid "Cerca studente, classe, dispositivo"
 msgstr "Search student, class, device"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/base.html
-#: eduwisp_portal/templates/eduwisp_portal/base.html
-msgid "Ruolo"
-msgstr "Role"
-
-#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
 #: eduwisp_portal/templates/eduwisp_portal/base.html eduwisp_portal/vista.py
 msgid "Vicepreside"
 msgstr "Deputy head"
@@ -1772,10 +2620,6 @@ msgstr "You are viewing as %(chi)s: read only, access recorded."
 #: eduwisp_portal/templates/eduwisp_portal/vedi_come.html
 msgid "Istituto"
 msgstr "School"
-
-#: eduwisp_portal/templates/eduwisp_portal/albero/base.html
-msgid "Chi"
-msgstr "Who"
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/base.html
 msgid "Su"
@@ -2070,7 +2914,6 @@ msgstr ""
 "%(invariati)s unchanged, %(scartate)s rows discarded."
 
 #: eduwisp_users/admin.py
-#| msgid "Impostazioni e dati"
 msgid "Importa comuni da CSV"
 msgstr "Import municipalities from CSV"
 
@@ -2083,7 +2926,6 @@ msgid "Basato su EduWISP"
 msgstr "Based on EduWISP"
 
 #: eduwisp_users/templates/admin/base_site.html
-#| msgid "· Software libero con licenza"
 msgid "Software libero con licenza"
 msgstr "Free software licensed under"
 
@@ -2125,19 +2967,16 @@ msgid "Prova: niente è stato salvato"
 msgstr "Dry run: nothing was saved"
 
 #: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
-#| msgid "Impostazioni"
 msgid "Importazione eseguita"
 msgstr "Import completed"
 
 #: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
 #, python-format
-#| msgid "Oggi: %(n)s"
 msgid "Nuovi: %(n)s"
 msgstr "New: %(n)s"
 
 #: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
 #, python-format
-#| msgid "Aggiornata il %(il)s"
 msgid "Aggiornati: %(n)s"
 msgstr "Updated: %(n)s"
 
@@ -2164,9 +3003,6 @@ msgid "Nuova password · EduWISP"
 msgstr "New password · EduWISP"
 
 #: eduwisp_users/templates/eduwisp_users/password_nuova.html
-#| msgid ""
-#| "Il link è scaduto o è già stato usato. Se non hai ancora confermato, "
-#| "registrati di nuovo."
 msgid ""
 "Il link è scaduto o è già stato usato. Prova ad accedere dall'app: se "
 "l'account è ancora bloccato ti arriva un nuovo link per email."
@@ -2175,7 +3011,6 @@ msgstr ""
 "if the account is still locked you will get a new link by email."
 
 #: eduwisp_users/templates/eduwisp_users/password_nuova.html
-#| msgid "Password"
 msgid "Password cambiata"
 msgstr "Password changed"
 
@@ -2188,7 +3023,6 @@ msgstr ""
 "phones linked before will ask you to sign in again."
 
 #: eduwisp_users/templates/eduwisp_users/password_nuova.html
-#| msgid "Scegli una persona."
 msgid "Scegli una nuova password"
 msgstr "Choose a new password"
 
@@ -2237,9 +3071,6 @@ msgstr ""
 " phone with you."
 
 #: eduwisp_users/templates/eduwisp_users/sicurezza.html
-#| msgid ""
-#| "Questo account è in sola lettura: puoi guardare tutto, ma nessuna modifica è"
-#| " possibile."
 msgid ""
 "Questo account è in sola lettura: la verifica in due passaggi non si può "
 "cambiare."
@@ -2263,7 +3094,6 @@ msgid "Nuovi codici di recupero"
 msgstr "New recovery codes"
 
 #: eduwisp_users/templates/eduwisp_users/sicurezza.html
-#| msgid "Codice di verifica"
 msgid "Spegni la verifica"
 msgstr "Turn verification off"
 
@@ -2296,18 +3126,12 @@ msgid "2. Scrivi il codice che vedi"
 msgstr "2. Enter the code you see"
 
 #: eduwisp_users/templates/eduwisp_users/sicurezza.html
-#| msgid "Codice di verifica"
 msgid "Codice di 6 cifre"
 msgstr "6-digit code"
 
 #: eduwisp_users/templates/eduwisp_users/sicurezza.html
-#| msgid "Attivo"
 msgid "Attiva"
 msgstr "Turn on"
-
-#: eduwisp_users/templates/eduwisp_users/sicurezza.html
-msgid "Annulla"
-msgstr "Cancel"
 
 #: eduwisp_users/templates/eduwisp_users/sicurezza.html
 msgid ""
@@ -2320,7 +3144,6 @@ msgstr ""
 "phone. Someone who finds out only the password cannot get in."
 
 #: eduwisp_users/templates/eduwisp_users/sicurezza.html
-#| msgid "Serve la verifica in due passaggi"
 msgid "Attiva la verifica in due passaggi"
 msgstr "Turn on two-step verification"
 
@@ -2329,12 +3152,10 @@ msgid "Dopo l'attivazione dovrai rifare l'accesso sui telefoni collegati."
 msgstr "After turning it on you will have to sign in again on linked phones."
 
 #: eduwisp_users/views_password.py
-#| msgid "Password"
 msgid "Nuova password"
 msgstr "New password"
 
 #: eduwisp_users/views_password.py
-#| msgid "Ripeti la password"
 msgid "Ripeti la nuova password"
 msgstr "Repeat the new password"
 
@@ -2351,6 +3172,5 @@ msgid "Codice non corretto: controlla l'ora del telefono e riprova."
 msgstr "Wrong code: check the time on your phone and try again."
 
 #: eduwisp_users/web_due_passaggi.py
-#| msgid "Verifica in due passaggi"
 msgid "Verifica in due passaggi spenta."
 msgstr "Two-step verification turned off."
