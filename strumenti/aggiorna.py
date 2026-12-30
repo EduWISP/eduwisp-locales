@@ -40,6 +40,7 @@ MODULI = [
 
 # Installatore della ISO (non Django): un catalogo a parte, dominio «eduwisp-iso».
 ISO = ("eduwisp-family-iso", "eduwisp-installer")
+PANNELLO = ("eduwisp-family-iso", "management", "eduwisp_management.py")
 DOMINIO_ISO = "eduwisp-iso"
 
 
@@ -111,13 +112,19 @@ def estrai(radice):
 
 
 def estrai_iso(radice):
-    """Testi dell'installatore con xgettext (_(…) in Python), uniti ai .po di ogni lingua."""
+    """Testi dell'installatore e del pannello di gestione con xgettext (_(…) e N_(…)).
+
+    Uniti ai .po di ogni lingua.
+    """
     import subprocess
 
     import polib
 
     cartella = radice.joinpath(*ISO)
     sorgenti = sorted(str(p) for p in cartella.glob("*.py"))
+    pannello = radice.joinpath(*PANNELLO)
+    if pannello.exists():
+        sorgenti.append(str(pannello))
     if not sorgenti:
         print(f"manca {cartella}: saltato")
         return
@@ -128,6 +135,7 @@ def estrai_iso(radice):
                 "xgettext",
                 "--language=Python",
                 "--keyword=_",
+                "--keyword=N_",
                 "--from-code=UTF-8",
                 "--add-location=file",
                 "-o",

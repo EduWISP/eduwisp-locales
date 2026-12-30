@@ -51,6 +51,7 @@ msgstr "Proxy (edge)"
 
 #: eduwisp-family-iso/eduwisp-installer/answers.py
 #: eduwisp-family-iso/eduwisp-installer/interface.py
+#: eduwisp-family-iso/management/eduwisp_management.py
 msgid "Backup"
 msgstr "Backup"
 
@@ -561,6 +562,7 @@ msgid "Server"
 msgstr "Server"
 
 #: eduwisp-family-iso/eduwisp-installer/interface.py
+#: eduwisp-family-iso/management/eduwisp_management.py
 msgid "Accesso"
 msgstr "Access"
 
@@ -1227,3 +1229,593 @@ msgstr "Exposure: {e}"
 #, python-brace-format
 msgid "Accesso SSH con {chiavi_ssh} chiave/i: niente password"
 msgstr "SSH access with {chiavi_ssh} key(s): no password"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid "{n} g"
+msgstr "{n} d"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "attivo"
+msgstr "on"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "spento"
+msgstr "off"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "sconosciuto"
+msgstr "unknown"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "avvio BIOS"
+msgstr "BIOS boot"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "presente"
+msgstr "present"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "assente"
+msgstr "missing"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Esci"
+msgstr "Sign out"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Stato"
+msgstr "Status"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Proxy"
+msgstr "Proxy"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Certificato"
+msgstr "Certificate"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Sicurezza"
+msgstr "Security"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "gestione"
+msgstr "management"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"Pannello raggiungibile solo dalla rete di gestione. Ogni accesso è "
+"registrato."
+msgstr ""
+"This panel can be reached only from the management network. Every sign-in is"
+" logged."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Utente"
+msgstr "User"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Password"
+msgstr "Password"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Codice OTP (app Authenticator)"
+msgstr "OTP code (authenticator app)"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"Utente <code>admin</code> e la password di root scelta nell'installatore. Il"
+" codice serve solo se hai attivato l'app di autenticazione; altrimenti "
+"lascialo vuoto."
+msgstr ""
+"User <code>admin</code> and the root password chosen in the installer. The "
+"code is needed only if you turned on the authenticator app; otherwise leave "
+"it empty."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Entra"
+msgstr "Sign in"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"La verifica in due passaggi (app di autenticazione) è "
+"<strong>attiva</strong>: ad ogni accesso chiede anche il codice dell'app."
+msgstr ""
+"Two-step verification (authenticator app) is <strong>on</strong>: every "
+"sign-in also asks for the app's code."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Disattiva la verifica in due passaggi"
+msgstr "Turn off two-step verification"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Inquadra il QR con l'app (Aegis, FreeOTP, Google Authenticator…):"
+msgstr ""
+"Scan the QR code with the app (Aegis, FreeOTP, Google Authenticator…):"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Oppure inserisci a mano la chiave:"
+msgstr "Or type the key by hand:"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Codice OTP (le 6 cifre dell'app)"
+msgstr "OTP code (the app's 6 digits)"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Attiva la verifica in due passaggi"
+msgstr "Turn on two-step verification"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"La verifica in due passaggi è <strong>facoltativa</strong> e ora <strong>non"
+" è attiva</strong>: entri con utente e password."
+msgstr ""
+"Two-step verification is <strong>optional</strong> and is now "
+"<strong>off</strong>: you sign in with user and password."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"Attivala per chiedere anche un codice dell'app di autenticazione ad ogni "
+"accesso: consigliato, perché il pannello ha accesso completo al server."
+msgstr ""
+"Turn it on to also ask for an authenticator app code at every sign-in: "
+"recommended, because the panel has full access to the server."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "parte all'avvio"
+msgstr "starts at boot"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "manuale"
+msgstr "manual"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "su richiesta"
+msgstr "on demand"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "bloccato"
+msgstr "masked"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "automatico"
+msgstr "automatic"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "alias"
+msgstr "alias"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Sistema"
+msgstr "System"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Dati cifrati"
+msgstr "Encrypted data"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Archivi"
+msgstr "Archives"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid "{usato} di {totale}"
+msgstr "{usato} of {totale}"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid "{spazio} liberi"
+msgstr "{spazio} free"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Backup non configurato."
+msgstr "Backup not configured."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "in corso"
+msgstr "running"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "nessuno dall'accensione del server"
+msgstr "none since the server was switched on"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "riuscito"
+msgstr "succeeded"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "NON riuscito"
+msgstr "FAILED"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Ultimo:"
+msgstr "Last:"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Ultimo avvio programmato:"
+msgstr "Last scheduled run:"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Prossimo:"
+msgstr "Next:"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "non leggibile"
+msgstr "unreadable"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "nginx non risponde sulla porta 443."
+msgstr "nginx does not answer on port 443."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "autofirmato"
+msgstr "self-signed"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid "scade tra {n} giorni"
+msgstr "expires in {n} days"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Emesso da:"
+msgstr "Issued by:"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Scadenza:"
+msgstr "Expires:"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid "{n} in attesa"
+msgstr "{n} pending"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "di cui di sicurezza:"
+msgstr "security updates among them:"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "serve un riavvio"
+msgstr "reboot needed"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "nessuno"
+msgstr "none"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "aperti"
+msgstr "open"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "CHIUSI"
+msgstr "CLOSED"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"Per aprirli: <code>eduwisp-data</code> via SSH, con il codice dei dati."
+msgstr "To open them: <code>eduwisp-data</code> over SSH, with the data code."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Nessun server autorizzato: <code>eduwisp-backup-server aggiungi</code>"
+msgstr "No authorised server: <code>eduwisp-backup-server aggiungi</code>"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "disco degli archivi montato"
+msgstr "archive disk mounted"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "disco degli archivi NON montato"
+msgstr "archive disk NOT mounted"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Gli archivi sono cifrati dai server: qui non si possono leggere."
+msgstr "The archives are encrypted by the servers: they cannot be read here."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "indirizzi non leggibili"
+msgstr "addresses unreadable"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Aggiorna"
+msgstr "Refresh"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Acceso da"
+msgstr "Up for"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Carico"
+msgstr "Load"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Memoria"
+msgstr "Memory"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Secure Boot"
+msgstr "Secure Boot"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Dischi"
+msgstr "Disks"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Certificato del sito"
+msgstr "Website certificate"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Aggiornamenti"
+msgstr "Updates"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Servizi"
+msgstr "Services"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Unità con errori"
+msgstr "Failed units"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"Questo server non pubblica un sito, quindi non ha un certificato HTTPS."
+msgstr ""
+"This server does not publish a website, so it has no HTTPS certificate."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"Impossibile leggere il certificato attuale (nginx non risponde sulla 443)."
+msgstr "Cannot read the current certificate (nginx does not answer on 443)."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Emesso da"
+msgstr "Issued by"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Scadenza"
+msgstr "Expires"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "impostate"
+msgstr "set"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "non impostate"
+msgstr "not set"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Attuale"
+msgstr "Current"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Carica un certificato"
+msgstr "Upload a certificate"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Certificato completo (catena, PEM)"
+msgstr "Full certificate (chain, PEM)"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Chiave privata (PEM)"
+msgstr "Private key (PEM)"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Carica e attiva"
+msgstr "Upload and activate"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Let's Encrypt"
+msgstr "Let's Encrypt"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Email per gli avvisi di scadenza"
+msgstr "Email for expiry warnings"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Verifica"
+msgstr "Validation"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "HTTP (porta 80, server raggiungibile da Internet)"
+msgstr "HTTP (port 80, server reachable from the Internet)"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "DNS (anche dietro proxy/NAT, o wildcard)"
+msgstr "DNS (also behind a proxy/NAT, or wildcard)"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Provider DNS"
+msgstr "DNS provider"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Credenziali del provider, come le vuole certbot (una per riga)"
+msgstr "Provider credentials, as certbot wants them (one per line)"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid ""
+"Credenziali DNS attuali: <strong>{stato}</strong>. Lasciale vuote per tenere"
+" quelle già salvate. Valgono solo per la verifica DNS."
+msgstr ""
+"Current DNS credentials: <strong>{stato}</strong>. Leave empty to keep the "
+"saved ones. They are used only for DNS validation."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Ordina / Rinnova ora"
+msgstr "Order / renew now"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Rinnovo"
+msgstr "Renewal"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Rinnova ora il certificato Let's Encrypt"
+msgstr "Renew the Let's Encrypt certificate now"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Azione non valida."
+msgstr "Invalid action."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Sito inesistente."
+msgstr "No such site."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Porta non valida."
+msgstr "Invalid port."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Nome del sito non valido (minuscole, cifre, _)."
+msgstr "Invalid site name (lowercase letters, digits, _)."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Esiste già un sito con questo nome."
+msgstr "A site with this name already exists."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Indirizzo del server di destinazione non valido."
+msgstr "Invalid destination server address."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Porta fuori intervallo."
+msgstr "Port out of range."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Indica almeno un dominio."
+msgstr "Enter at least one domain."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid "Dominio non valido: {dominio}"
+msgstr "Invalid domain: {dominio}"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid "Il dominio {dominio} è già pubblicato da un altro sito."
+msgstr "The domain {dominio} is already published by another site."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Rimuovi"
+msgstr "Remove"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Sito"
+msgstr "Site"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Domini"
+msgstr "Domains"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Destinazione"
+msgstr "Destination"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Nessun sito pubblicato. Aggiungine uno qui sotto."
+msgstr "No site published. Add one below."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Proxy (siti pubblicati)"
+msgstr "Proxy (published sites)"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"Il proxy legge solo il nome del sito (SNI) e inoltra la connessione cifrata "
+"al server di destinazione: non decifra nulla e non tiene registri. Il "
+"certificato HTTPS sta sul server di destinazione."
+msgstr ""
+"The proxy reads only the site name (SNI) and forwards the encrypted "
+"connection to the destination server: it decrypts nothing and keeps no logs."
+" The HTTPS certificate is on the destination server."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Siti"
+msgstr "Sites"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Aggiungi un sito"
+msgstr "Add a site"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Nome breve (minuscole, cifre, _)"
+msgstr "Short name (lowercase letters, digits, _)"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Domini (uno o più, separati da spazio o virgola)"
+msgstr "Domains (one or more, separated by spaces or commas)"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Indirizzo del server di destinazione"
+msgstr "Destination server address"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Porta (di solito 8443)"
+msgstr "Port (usually 8443)"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Aggiungi e pubblica"
+msgstr "Add and publish"
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Troppi tentativi: riprova tra qualche minuto."
+msgstr "Too many attempts: try again in a few minutes."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Utente, password o codice non validi."
+msgstr "Invalid user, password or code."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Sessione scaduta: riprova."
+msgstr "Session expired: try again."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"Codice non valido: controlla che l'ora del telefono sia giusta e riprova."
+msgstr "Invalid code: check that the phone's clock is right and try again."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Solo dalla rete di gestione."
+msgstr "Only from the management network."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Fatto. Entra con la nuova password e il codice dell'app."
+msgstr "Done. Sign in with the new password and the app's code."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Pagina inesistente."
+msgstr "No such page."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Scegli un'operazione valida."
+msgstr "Choose a valid operation."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Incolla il certificato completo (catena) in formato PEM."
+msgstr "Paste the full certificate (chain) in PEM format."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Incolla la chiave privata in formato PEM."
+msgstr "Paste the private key in PEM format."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Scrivi un'email valida per gli avvisi di scadenza."
+msgstr "Enter a valid email for expiry warnings."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Scegli il provider DNS."
+msgstr "Choose the DNS provider."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Mancano le credenziali del provider DNS."
+msgstr "The DNS provider credentials are missing."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Richiesta non valida."
+msgstr "Invalid request."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Verifica in due passaggi attivata."
+msgstr "Two-step verification turned on."
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Verifica in due passaggi disattivata."
+msgstr "Two-step verification turned off."
