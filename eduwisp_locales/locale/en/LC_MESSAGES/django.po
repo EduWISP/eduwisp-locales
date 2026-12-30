@@ -182,11 +182,10 @@ msgstr "You must be an adult to sign up."
 
 #: eduwisp_family/registrazione_web.py
 #, python-format
-#| msgid "Il codice fiscale non corrisponde alla data di nascita."
 msgid "Il codice fiscale indica come luogo di nascita %(luogo)s."
 msgstr "The Italian tax code gives %(luogo)s as the place of birth."
 
-#: eduwisp_family/registrazione_web.py
+#: eduwisp_family/registrazione_web.py eduwisp_users/views_password.py
 msgid "Le due password non coincidono."
 msgstr "The two passwords do not match."
 
@@ -1021,6 +1020,7 @@ msgstr "Skip to content"
 #: eduwisp_family/templates/eduwisp_family/pannello/base.html
 #: eduwisp_portal/templates/eduwisp_portal/albero/base.html
 #: eduwisp_portal/templates/eduwisp_portal/base.html
+#: eduwisp_users/templates/admin/base_site.html
 msgid "Sicurezza"
 msgstr "Security"
 
@@ -1111,6 +1111,7 @@ msgid "Conferma l'indirizzo"
 msgstr "Confirm the address"
 
 #: eduwisp_family/templates/eduwisp_family/registrati_conferma.html
+#: eduwisp_users/templates/eduwisp_users/password_nuova.html
 msgid "Link non valido"
 msgstr "Invalid link"
 
@@ -1176,11 +1177,11 @@ msgstr "Invalid date of birth (YYYY-MM-DD)."
 msgid "Minuti: 0 per bloccare, null per lasciarla libera."
 msgstr "Minutes: 0 to block, null to leave it free."
 
-#: eduwisp_portal/accesso.py
+#: eduwisp_portal/accesso.py eduwisp_users/web_due_passaggi.py
 msgid "Troppi codici sbagliati: riprova tra 15 minuti."
 msgstr "Too many wrong codes: try again in 15 minutes."
 
-#: eduwisp_portal/accesso.py
+#: eduwisp_portal/accesso.py eduwisp_users/web_due_passaggi.py
 msgid "Codice non corretto."
 msgstr "Incorrect code."
 
@@ -1269,14 +1270,17 @@ msgid "Nome utente"
 msgstr "Username"
 
 #: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
+#: eduwisp_users/templates/eduwisp_users/accedi_codice.html
 msgid "Codice di verifica"
 msgstr "Verification code"
 
 #: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
+#: eduwisp_users/templates/eduwisp_users/accedi_codice.html
 msgid "Torna all'accesso"
 msgstr "Back to sign in"
 
 #: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
+#: eduwisp_users/templates/eduwisp_users/accedi_codice.html
 msgid ""
 "Apri la tua app di autenticazione e scrivi il codice di 6 cifre di EduWISP. "
 "Se non hai il telefono, usa uno dei codici di recupero."
@@ -1285,10 +1289,12 @@ msgstr ""
 "have your phone, use one of the recovery codes."
 
 #: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
+#: eduwisp_users/templates/eduwisp_users/accedi_codice.html
 msgid "Codice"
 msgstr "Code"
 
 #: eduwisp_portal/templates/eduwisp_portal/accedi_codice.html
+#: eduwisp_users/templates/eduwisp_users/accedi_codice.html
 msgid "Verifica"
 msgstr "Verify"
 
@@ -1892,6 +1898,7 @@ msgid "· Software libero con licenza"
 msgstr "· Free software licensed under"
 
 #: eduwisp_portal/templates/eduwisp_portal/base.html
+#: eduwisp_users/templates/admin/base_site.html
 msgid "Codice sorgente"
 msgstr "Source code"
 
@@ -2022,6 +2029,328 @@ msgstr "Teacher"
 msgid "Famiglia"
 msgstr "Family"
 
+#: eduwisp_users/admin.py
+msgid "Sblocca gli account selezionati (la password resta quella)"
+msgstr "Unlock the selected accounts (the password stays the same)"
+
+#: eduwisp_users/admin.py
+#, python-format
+msgid "Account sbloccati: %(n)s."
+msgstr "Accounts unlocked: %(n)s."
+
+#: eduwisp_users/admin.py
+msgid "File CSV"
+msgstr "CSV file"
+
+#: eduwisp_users/admin.py
+msgid ""
+"Elenco dei comuni dell'ISTAT, elenco degli Stati esteri o un CSV con le "
+"colonne codice_catastale; nome; provincia; regione; cap; soppresso_il. "
+"Massimo 5 MB."
+msgstr ""
+"ISTAT list of municipalities, list of foreign states or a CSV with the "
+"columns codice_catastale; nome; provincia; regione; cap; soppresso_il. 5 MB "
+"at most."
+
+#: eduwisp_users/admin.py
+msgid "Solo prova: conta cosa cambierebbe senza salvare"
+msgstr "Dry run only: count what would change without saving"
+
+#: eduwisp_users/admin.py
+msgid "Il file supera 5 MB."
+msgstr "The file is larger than 5 MB."
+
+#: eduwisp_users/admin.py
+#, python-format
+msgid ""
+"Comuni importati: %(nuovi)s nuovi, %(aggiornati)s aggiornati, %(invariati)s "
+"invariati, %(scartate)s righe scartate."
+msgstr ""
+"Municipalities imported: %(nuovi)s new, %(aggiornati)s updated, "
+"%(invariati)s unchanged, %(scartate)s rows discarded."
+
+#: eduwisp_users/admin.py
+#| msgid "Impostazioni e dati"
+msgid "Importa comuni da CSV"
+msgstr "Import municipalities from CSV"
+
 #: eduwisp_users/admin_sites.py
 msgid "Log in"
 msgstr "Log in"
+
+#: eduwisp_users/templates/admin/base_site.html
+msgid "Basato su EduWISP"
+msgstr "Based on EduWISP"
+
+#: eduwisp_users/templates/admin/base_site.html
+#| msgid "· Software libero con licenza"
+msgid "Software libero con licenza"
+msgstr "Free software licensed under"
+
+#: eduwisp_users/templates/admin/eduwisp_users/municipality/change_list.html
+#: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
+msgid "Importa da CSV"
+msgstr "Import from CSV"
+
+#: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
+msgid "Home"
+msgstr "Home"
+
+#: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
+msgid ""
+"Il file aggiorna i comuni che ci sono già e aggiunge i nuovi. Non cancella "
+"nulla: un comune soppresso resta, perché è ancora il luogo di nascita di "
+"qualcuno. Un campo vuoto nel file non cancella quello già scritto. Dopo "
+"l'importazione ogni comune si può correggere a mano."
+msgstr ""
+"The file updates the municipalities already present and adds new ones. It "
+"deletes nothing: an abolished municipality stays, because it is still "
+"someone's place of birth. An empty field in the file does not erase what is "
+"already there. After the import every municipality can be corrected by hand."
+
+#: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
+msgid ""
+"I comuni ufficiali dell'ISTAT e quelli soppressi dell'ANPR sono già "
+"caricati. Qui si importano le correzioni, l'elenco completo degli Stati "
+"esteri dell'ISTAT («Codice AT») o un file con le colonne codice_catastale e "
+"cap per aggiungere i CAP."
+msgstr ""
+"The official ISTAT municipalities and the abolished ones from ANPR are "
+"already loaded. Here you import corrections, the full ISTAT list of foreign "
+"states (“Codice AT”) or a file with the columns codice_catastale and cap to "
+"add postal codes."
+
+#: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
+msgid "Prova: niente è stato salvato"
+msgstr "Dry run: nothing was saved"
+
+#: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
+#| msgid "Impostazioni"
+msgid "Importazione eseguita"
+msgstr "Import completed"
+
+#: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
+#, python-format
+#| msgid "Oggi: %(n)s"
+msgid "Nuovi: %(n)s"
+msgstr "New: %(n)s"
+
+#: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
+#, python-format
+#| msgid "Aggiornata il %(il)s"
+msgid "Aggiornati: %(n)s"
+msgstr "Updated: %(n)s"
+
+#: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
+#, python-format
+msgid "Invariati: %(n)s"
+msgstr "Unchanged: %(n)s"
+
+#: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
+#, python-format
+msgid "Righe scartate: %(n)s"
+msgstr "Rows discarded: %(n)s"
+
+#: eduwisp_users/templates/admin/eduwisp_users/municipality/importa.html
+msgid "(mostrate le prime 50)"
+msgstr "(first 50 shown)"
+
+#: eduwisp_users/templates/eduwisp_users/accedi_codice.html
+msgid "L'accesso è scaduto: torna indietro e scrivi di nuovo la password."
+msgstr "The sign-in has expired: go back and enter your password again."
+
+#: eduwisp_users/templates/eduwisp_users/password_nuova.html
+msgid "Nuova password · EduWISP"
+msgstr "New password · EduWISP"
+
+#: eduwisp_users/templates/eduwisp_users/password_nuova.html
+#| msgid ""
+#| "Il link è scaduto o è già stato usato. Se non hai ancora confermato, "
+#| "registrati di nuovo."
+msgid ""
+"Il link è scaduto o è già stato usato. Prova ad accedere dall'app: se "
+"l'account è ancora bloccato ti arriva un nuovo link per email."
+msgstr ""
+"The link has expired or has already been used. Try signing in from the app: "
+"if the account is still locked you will get a new link by email."
+
+#: eduwisp_users/templates/eduwisp_users/password_nuova.html
+#| msgid "Password"
+msgid "Password cambiata"
+msgstr "Password changed"
+
+#: eduwisp_users/templates/eduwisp_users/password_nuova.html
+msgid ""
+"L'account è di nuovo attivo. Accedi dall'app con la nuova password: i "
+"telefoni collegati prima ti chiederanno di rifare l'accesso."
+msgstr ""
+"The account is active again. Sign in from the app with the new password: "
+"phones linked before will ask you to sign in again."
+
+#: eduwisp_users/templates/eduwisp_users/password_nuova.html
+#| msgid "Scegli una persona."
+msgid "Scegli una nuova password"
+msgstr "Choose a new password"
+
+#: eduwisp_users/templates/eduwisp_users/password_nuova.html
+msgid ""
+"L'account è stato bloccato perché la password è stata sbagliata troppe "
+"volte. Se non eri tu, scegline una che solo tu conosci."
+msgstr ""
+"The account was locked because the wrong password was entered too many "
+"times. If it wasn't you, choose one that only you know."
+
+#: eduwisp_users/templates/eduwisp_users/password_nuova.html
+msgid ""
+"Almeno 12 caratteri. Una frase di più parole è facile da ricordare e "
+"difficile da indovinare."
+msgstr ""
+"At least 12 characters. A phrase of several words is easy to remember and "
+"hard to guess."
+
+#: eduwisp_users/templates/eduwisp_users/password_nuova.html
+msgid "Salva la nuova password"
+msgstr "Save the new password"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid "Sicurezza dell'account"
+msgstr "Account security"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid "← Torna indietro"
+msgstr "← Go back"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid "I tuoi codici di recupero"
+msgstr "Your recovery codes"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid "Scrivili su carta o salvali in un posto sicuro adesso:"
+msgstr "Write them on paper or save them somewhere safe now:"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid ""
+"non li vedrai più. Ognuno vale una volta sola, se non hai il telefono con "
+"te."
+msgstr ""
+"you won't see them again. Each one works only once, when you don't have your"
+" phone with you."
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+#| msgid ""
+#| "Questo account è in sola lettura: puoi guardare tutto, ma nessuna modifica è"
+#| " possibile."
+msgid ""
+"Questo account è in sola lettura: la verifica in due passaggi non si può "
+"cambiare."
+msgstr "This account is read-only: two-step verification cannot be changed."
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+#, python-format
+msgid ""
+"La <strong>verifica in due passaggi è attiva</strong>. Codici di recupero "
+"ancora validi: %(codici_rimasti)s."
+msgstr ""
+"<strong>Two-step verification is on</strong>. Recovery codes still valid: "
+"%(codici_rimasti)s."
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid "Codice dell'app di autenticazione (o di recupero)"
+msgstr "Code from the authenticator app (or a recovery code)"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid "Nuovi codici di recupero"
+msgstr "New recovery codes"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+#| msgid "Codice di verifica"
+msgid "Spegni la verifica"
+msgstr "Turn verification off"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid ""
+"Per spegnerla o per avere nuovi codici serve un codice valido: così non può "
+"farlo chi trova il computer acceso."
+msgstr ""
+"Turning it off or getting new codes needs a valid code: so someone who finds"
+" the computer unlocked cannot do it."
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid "1. Inquadra il QR"
+msgstr "1. Scan the QR code"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid ""
+"Con un'app di autenticazione (per esempio FreeOTP, Aegis o quella che usi "
+"già) inquadra il QR."
+msgstr ""
+"Scan the QR code with an authenticator app (for example FreeOTP, Aegis or "
+"the one you already use)."
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid "Se non puoi inquadrarlo, scrivi a mano questo codice nell'app:"
+msgstr "If you can't scan it, type this code into the app by hand:"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid "2. Scrivi il codice che vedi"
+msgstr "2. Enter the code you see"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+#| msgid "Codice di verifica"
+msgid "Codice di 6 cifre"
+msgstr "6-digit code"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+#| msgid "Attivo"
+msgid "Attiva"
+msgstr "Turn on"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid "Annulla"
+msgstr "Cancel"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid ""
+"Con la <strong>verifica in due passaggi</strong>, per entrare servono la "
+"password e un codice di 6 cifre che cambia ogni 30 secondi, preso da un'app "
+"sul tuo telefono. Chi scopre la password da solo non entra."
+msgstr ""
+"With <strong>two-step verification</strong>, signing in needs your password "
+"and a 6-digit code that changes every 30 seconds, taken from an app on your "
+"phone. Someone who finds out only the password cannot get in."
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+#| msgid "Serve la verifica in due passaggi"
+msgid "Attiva la verifica in due passaggi"
+msgstr "Turn on two-step verification"
+
+#: eduwisp_users/templates/eduwisp_users/sicurezza.html
+msgid "Dopo l'attivazione dovrai rifare l'accesso sui telefoni collegati."
+msgstr "After turning it on you will have to sign in again on linked phones."
+
+#: eduwisp_users/views_password.py
+#| msgid "Password"
+msgid "Nuova password"
+msgstr "New password"
+
+#: eduwisp_users/views_password.py
+#| msgid "Ripeti la password"
+msgid "Ripeti la nuova password"
+msgstr "Repeat the new password"
+
+#: eduwisp_users/views_password.py
+msgid "Scegli una password diversa da quella di prima."
+msgstr "Choose a password different from the previous one."
+
+#: eduwisp_users/web_due_passaggi.py
+msgid "QR per l'app di autenticazione"
+msgstr "QR code for the authenticator app"
+
+#: eduwisp_users/web_due_passaggi.py
+msgid "Codice non corretto: controlla l'ora del telefono e riprova."
+msgstr "Wrong code: check the time on your phone and try again."
+
+#: eduwisp_users/web_due_passaggi.py
+#| msgid "Verifica in due passaggi"
+msgid "Verifica in due passaggi spenta."
+msgstr "Two-step verification turned off."

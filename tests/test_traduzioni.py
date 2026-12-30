@@ -50,3 +50,15 @@ def test_segnaposto_uguali(po_path):
 def test_mo_leggibile():
     t = gettext.translation("django", eduwisp_locales.cartella(), languages=["en"])
     assert t.gettext("") is not None
+
+
+def test_segna_pagine_testo_su_piu_righe():
+    spec = importlib.util.spec_from_file_location(
+        "segna_pagine", Path(__file__).resolve().parents[1] / "strumenti" / "segna_pagine.py"
+    )
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    assert m.avvolgi("Una riga") == '{% translate "Una riga" %}'
+    assert m.avvolgi("Prima\nseconda") == (
+        "{% blocktranslate trimmed %}Prima\nseconda{% endblocktranslate %}"
+    )
