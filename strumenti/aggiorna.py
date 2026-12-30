@@ -124,8 +124,16 @@ def estrai_iso(radice):
     with tempfile.TemporaryDirectory() as lavoro:
         pot = Path(lavoro) / "iso.pot"
         subprocess.run(
-            ["xgettext", "--language=Python", "--keyword=_", "--from-code=UTF-8", "--add-location=file",
-             "-o", str(pot), *[os.path.relpath(p, radice) for p in sorgenti]],
+            [
+                "xgettext",
+                "--language=Python",
+                "--keyword=_",
+                "--from-code=UTF-8",
+                "--add-location=file",
+                "-o",
+                str(pot),
+                *[os.path.relpath(p, radice) for p in sorgenti],
+            ],
             check=True,
             cwd=radice,
         )

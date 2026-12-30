@@ -19,9 +19,32 @@ import sys
 FRASE = re.compile(r"[A-Za-zÀ-ÿ].*\s|\s.*[A-Za-zÀ-ÿ]")
 SALTA_INIZIO = ("/", "-", "%", "{", "<", "http", "#")
 # Funzioni i cui argomenti non sono mai testo per le persone.
-NON_TESTO = {"run", "Popen", "check_output", "call", "open", "compile", "match", "search", "sub",
-             "split", "join", "startswith", "endswith", "replace", "get", "getenv", "setdefault",
-             "strftime", "strptime", "connect", "add_class", "append", "_", "gettext"}
+NON_TESTO = {
+    "run",
+    "Popen",
+    "check_output",
+    "call",
+    "open",
+    "compile",
+    "match",
+    "search",
+    "sub",
+    "split",
+    "join",
+    "startswith",
+    "endswith",
+    "replace",
+    "get",
+    "getenv",
+    "setdefault",
+    "strftime",
+    "strptime",
+    "connect",
+    "add_class",
+    "append",
+    "_",
+    "gettext",
+}
 
 
 def _nome_chiamata(n):
@@ -47,7 +70,11 @@ def candidati(sorgente):
     docstring = set()
     for n in ast.walk(albero):
         if isinstance(n, (ast.Module, ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
-            if n.body and isinstance(n.body[0], ast.Expr) and isinstance(n.body[0].value, ast.Constant):
+            if (
+                n.body
+                and isinstance(n.body[0], ast.Expr)
+                and isinstance(n.body[0].value, ast.Constant)
+            ):
                 docstring.add(n.body[0].value)
     trovati = []
     for n in ast.walk(albero):
@@ -83,10 +110,10 @@ def candidati(sorgente):
 def _sostituto(n, righe):
     def pezzo(a):
         if a.lineno == a.end_lineno:
-            return righe[a.lineno - 1].encode()[a.col_offset:a.end_col_offset].decode()
-        testo = [righe[a.lineno - 1].encode()[a.col_offset:].decode()]
-        testo += righe[a.lineno:a.end_lineno - 1]
-        testo.append(righe[a.end_lineno - 1].encode()[:a.end_col_offset].decode())
+            return righe[a.lineno - 1].encode()[a.col_offset : a.end_col_offset].decode()
+        testo = [righe[a.lineno - 1].encode()[a.col_offset :].decode()]
+        testo += righe[a.lineno : a.end_lineno - 1]
+        testo.append(righe[a.end_lineno - 1].encode()[: a.end_col_offset].decode())
         return "\n".join(testo)
 
     if isinstance(n, ast.Constant):
@@ -106,7 +133,9 @@ def _sostituto(n, righe):
             argomenti.append((nome, espressione))
         formato = ""
         if v.format_spec is not None:
-            formato = ":" + "".join(c.value for c in v.format_spec.values if isinstance(c, ast.Constant))
+            formato = ":" + "".join(
+                c.value for c in v.format_spec.values if isinstance(c, ast.Constant)
+            )
         conv = {-1: "", 115: "!s", 114: "!r", 97: "!a"}[v.conversion]
         parti.append("{" + nome + conv + formato + "}")
     testo = repr("".join(parti))
@@ -122,9 +151,9 @@ def segna(sorgente):
         nuovo = _sostituto(n, righe)
         inizio = righe[n.lineno - 1].encode()
         fine = righe[n.end_lineno - 1].encode()
-        testa = inizio[:n.col_offset].decode()
-        coda = fine[n.end_col_offset:].decode()
-        righe[n.lineno - 1:n.end_lineno] = (testa + nuovo + coda).split("\n")
+        testa = inizio[: n.col_offset].decode()
+        coda = fine[n.end_col_offset :].decode()
+        righe[n.lineno - 1 : n.end_lineno] = (testa + nuovo + coda).split("\n")
     return "\n".join(righe), len(nodi)
 
 
