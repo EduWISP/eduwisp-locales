@@ -48,6 +48,13 @@ def test_segnaposto_uguali(po_path):
             )
 
 
+@pytest.mark.parametrize("dominio", ["django", "eduwisp-iso"])
+def test_mo_leggibile_da_python(dominio):
+    """gettext della libreria standard (installatore) deve leggere ogni catalogo."""
+    t = gettext.translation(dominio, eduwisp_locales.cartella(), languages=["en"])
+    assert t.info().get("content-type", "").lower().endswith("charset=utf-8")
+
+
 def test_mo_leggibile():
     t = gettext.translation("django", eduwisp_locales.cartella(), languages=["en"])
     assert t.gettext("") is not None
