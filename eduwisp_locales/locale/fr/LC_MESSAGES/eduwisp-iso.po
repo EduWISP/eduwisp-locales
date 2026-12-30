@@ -8,6 +8,9 @@ msgstr ""
 "Last-Translator: EduWISP\n"
 "Language-Team: EduWISP\n"
 "Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 #: eduwisp-family-iso/eduwisp-installer/answers.py
 msgid "la password EduWISP delle risposte"
@@ -1060,4 +1063,85 @@ msgstr ""
 #, python-brace-format
 msgid ""
 "Risposte automatiche su {origine} non valide: {errore} Continua a mano."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Scuola — https://{sito_scuola}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Famiglia — https://{sito_famiglia}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Dashboard dei server — https://{sito} (solo dalla rete locale)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "    accesso: utente «{utente}», {scelta}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Pannello di gestione — https://{ip}:9443"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "    accesso: utente «admin», con la password di root qui sopra"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "    accesso: utente «admin», con la password di root scelta qui"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "IPv6: {ip6}   Gateway: {gateway6}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Scuola: https://{sito_scuola}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "   (con dati di esempio)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Famiglia: https://{sito_famiglia}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Proxy: {n} siti pubblicati"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Backup: archivi sul disco principale (cifrati)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Dashboard: https://{sito}   (solo dalla rete locale)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Certificato: {metodo}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Esposizione: {e}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Accesso SSH con {chiavi_ssh} chiave/i: niente password"
 msgstr ""

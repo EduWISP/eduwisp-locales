@@ -10,6 +10,7 @@ Avvolge in _("…") le stringhe che sembrano frasi per le persone: almeno una le
 non docstring, non chiavi di dizionario, non confronti, non indici, non argomenti di comandi.
 Le f-string diventano _("… {nome} …").format(nome=…). Va sempre riletta la differenza: i testi
 che il programma confronta o salva non vanno tradotti.
+Lancialo una volta sola per file: a un secondo giro rivede anche le chiavi già separate dai testi.
 """
 
 import ast
@@ -41,7 +42,6 @@ NON_TESTO = {
     "strptime",
     "connect",
     "add_class",
-    "append",
     "_",
     "gettext",
 }

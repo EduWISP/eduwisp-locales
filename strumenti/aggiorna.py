@@ -144,6 +144,15 @@ def estrai_iso(radice):
         po = polib.pofile(str(percorso)) if percorso.exists() else polib.POFile()
         po.merge(modello)
         po[:] = [v for v in po if not v.obsolete]
+        # Senza Content-Type gettext di Python legge il .mo come ASCII:
+        # si ferma sulle lettere accentate.
+        po.metadata.update(
+            {
+                "MIME-Version": "1.0",
+                "Content-Type": "text/plain; charset=UTF-8",
+                "Content-Transfer-Encoding": "8bit",
+            }
+        )
         po.save(str(percorso))
 
 
