@@ -1,0 +1,1063 @@
+# Traduzioni delle interfacce di EduWISP (ADR-0049).
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Michele Salerno e i contributori di EduWISP
+msgid ""
+msgstr ""
+"Project-Id-Version: eduwisp-locales\n"
+"Report-Msgid-Bugs-To: https://github.com/EduWISP/eduwisp-locales/issues\n"
+"Last-Translator: EduWISP\n"
+"Language-Team: EduWISP\n"
+"Language: fr\n"
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "la password EduWISP delle risposte"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "password «{password}»"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "TPM di questo server"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "servizio Tang {tang}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "a mano, con il codice a ogni avvio"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Scuola"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Famiglia"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Proxy (bordo)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Backup"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Dashboard dei server"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "autofirmato (prove)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "caricato"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Let's Encrypt (HTTP-01)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Let's Encrypt (DNS-01)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Indirizzo locale (LAN): {ip}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Indirizzo pubblico (WAN): {ip_wan}   Gateway: {gateway}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Indirizzo: {ip}   Gateway: {gateway}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Componenti: {nomi}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Disco da cancellare: {disco}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "DNS: {dns}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "solo rete interna"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "IP pubblico"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "reverse proxy "
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Server: {sito}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "SSH: porta {porta}, da {amministrazione}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Apertura dei dati: {format_r}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Amministratore: {utente} ({email})"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Indirizzo IP: scrivilo con la maschera, per esempio 192.168.1.29/24."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Indirizzo IP: questo è l'indirizzo della rete, non di un server."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Indirizzo IP pubblico (WAN): scrivilo con la maschera, per esempio "
+"203.0.113.10/29."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Indirizzo IP pubblico (WAN): questo è l'indirizzo della rete, non di un "
+"server."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Le reti locale (LAN) e pubblica (WAN) non possono sovrapporsi."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Gateway: scrivi un indirizzo IP valido, per esempio 192.168.1.1."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "DNS: scrivi uno o più indirizzi IP, separati da spazi."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"IPv6: scrivi sia l'indirizzo sia il gateway, oppure lascia vuoti tutti e "
+"due."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Indirizzo IPv6: scrivilo con il prefisso, per esempio 2001:db8::29/64."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Indirizzo IPv6: serve un indirizzo della tua rete, non uno riservato "
+"(fe80::, ff00::, ::1)."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Indirizzo IPv6: questo è l'indirizzo della rete, non di un server."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Gateway IPv6: un indirizzo della stessa rete o fe80::…, per esempio fe80::1."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Scegli almeno un componente da installare."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Il Backup va su una macchina dedicata: installalo da solo."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Il Proxy va su una macchina dedicata: installalo da solo."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "La Dashboard va su una macchina dedicata: installala da sola."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid ""
+"Dominio {nome}: scrivilo completo e in minuscolo, per esempio "
+"{nome}.example.org."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Nome del server: scrivilo completo e in minuscolo, per esempio "
+"eduwisp.example.org."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Scegli come si raggiunge il server."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Reverse proxy: scrivi il suo indirizzo IP, diverso da quello di questo "
+"server."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Scuola e Famiglia devono avere due domini diversi."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Siti del proxy: elenco non valido."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Proxy: aggiungi almeno un sito da pubblicare (nome, indirizzo, domini)."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Proxy: ogni sito vuole nome, indirizzo IP e almeno un dominio."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid ""
+"Proxy: il nome del sito «{name}» può avere solo lettere minuscole, numeri e "
+"_ (per esempio demo_scuola)."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Proxy: la porta di un sito non è valida."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Proxy: un dominio è un esempio (example.org, .test…): scrivi i domini veri "
+"dei siti da pubblicare."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Proxy: lo stesso dominio è su più siti."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Rete di amministrazione: per esempio 192.168.1.0/24."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Porta SSH: un numero da 1 a 65535, diverso da 80, 443 e 8443."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Apertura dei dati: scegli TPM, servizio Tang oppure a mano."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Servizio Tang: scrivi http://IP:porta, per esempio http://192.168.1.28:7500,"
+" oppure scegli un altro modo."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Servizio Tang: scrivi http://IP:porta, per esempio http://192.168.1.28:7500."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Servizio Tang: deve stare nella stessa rete del server, che all'avvio non ha"
+" ancora il gateway."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Email non valida."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Nome utente: da 3 a 31 caratteri, lettere minuscole, numeri, punto e "
+"trattini."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Impronta della password EduWISP: serve il formato pbkdf2_sha256$… di "
+"eduwisp-risposte."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Password di {nome}: almeno 12 caratteri."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "Le due password di {nome} sono diverse."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Impronta della password di root: serve il formato crypt ($y$… o $6$…)."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"Impronta della password del pannello: serve il formato scrypt$… di eduwisp-"
+"risposte."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Usa due password diverse per EduWISP e per root."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Scegli come ottenere il certificato HTTPS."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Certificato: incolla il certificato completo (catena, formato PEM)."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Chiave privata: incolla la chiave (formato PEM)."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Let's Encrypt: scrivi un'email valida per gli avvisi di scadenza."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"HTTP-01 non funziona dietro un reverse proxy: usa DNS-01 o carica un "
+"certificato."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"HTTP-01 richiede che il server sia raggiungibile da Internet: usa DNS-01 o "
+"carica un certificato."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "DNS-01: scegli il provider DNS."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "DNS-01: incolla le credenziali del provider (vedi l'aiuto del campo)."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "Scegli un disco."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid ""
+"File di risposte: manca «\"eduwisp\": {VERSIONE_RISPOSTE}» (versione del "
+"formato)."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "File di risposte: campi sconosciuti: "
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid "File di risposte: «{k}» deve essere un elenco."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"File di risposte: manca «\"cancella_disco\": true», la conferma che il disco"
+" si può cancellare."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid ""
+"File di risposte: «chiavi_ssh» vuole una o più chiavi SSH pubbliche valide."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+#, python-brace-format
+msgid ""
+"File di risposte: ci sono {len_dischi} dischi adatti, scrivi in «disco» "
+"quale usare."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/answers.py
+msgid "File di risposte: "
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/automatica.py
+#, python-brace-format
+msgid "{nome} non è JSON valido ({msg}, riga {lineno})."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/automatica.py
+#, python-brace-format
+msgid "{dev} ({nome}, reinstallazione chiesta dalla dashboard)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/automatica.py
+msgid "«macchine» e «comune» devono essere oggetti JSON."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/automatica.py
+msgid "nessuna macchina"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/automatica.py
+#, python-brace-format
+msgid "più macchine ({elenco})"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/automatica.py
+#, python-brace-format
+msgid "{quanti} con un MAC di questa macchina ({schede})."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+msgid "nessuna scheda di rete trovata"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+msgid "Copia del sistema"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+msgid "copia del sistema non riuscita"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "non riuscito: "
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+msgid ""
+"[Root] la password è quella scelta durante l'installazione.\n"
+"\n"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+msgid "[Dove accedere]\n"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+msgid "Si può usare solo dall'immagine avviabile EduWISP."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+msgid "Preparazione del disco e cifratura dei dati"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+msgid "Rete e nome del server"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+msgid "Apertura automatica dei dati"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+msgid "Avvio del sistema"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+msgid "Ultimi passi"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+#, python-brace-format
+msgid "errore in: {passo}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/engine.py
+msgid "Installazione completata"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Benvenuto"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Componenti"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Disco"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Rete"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Server"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Accesso"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Amministratore"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Riepilogo"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Installazione"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Codice dei dati"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "in prova"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Indietro"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Avanti"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Italiana"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Americana (US)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Britannica (UK)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Tedesca"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Francese"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Spagnola"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Svizzera"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Questo programma installa un server EduWISP."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Ti servono: un indirizzo IP libero, un dominio e la connessione a Internet."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Versione di prova: usa solo dati di esempio, mai dati veri di minori."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Tastiera (cambiala se i tasti non corrispondono):"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Il server della scuola: registro, dispositivi, app Studente."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Il controllo familiare: posizione e uso dei telefoni dei figli."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Il reverse proxy che pubblica gli altri server su Internet. Da solo, su una "
+"macchina dedicata."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "L'archivio cifrato dei backup. Da solo, su una macchina dedicata."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Controlla, aggiorna e ripristina tutti gli altri server, solo dalla rete "
+"locale. Da sola, su una macchina dedicata."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Cosa installa questa macchina?"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Scuola e Famiglia possono stare insieme sulla stessa macchina. Proxy, Backup"
+" e Dashboard vanno ognuno su una macchina dedicata."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Il disco scelto verrà cancellato. Il sistema resta in chiaro e si avvia da "
+"solo; i dati delle famiglie vanno in una parte cifrata. Prima c'è un'ultima "
+"conferma."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Si usa un solo disco. In una VM fai i backup, per esempio con Proxmox Backup"
+" Server; su un computer usa almeno un RAID 1."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+#, python-brace-format
+msgid "{path}   {size_10_9:.0f} GB   {strip}"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Nessun disco adatto: servono almeno 20 GB."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"La rete si imposta a mano: un server deve avere sempre lo stesso indirizzo."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Indirizzo IP con la maschera"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Per esempio 192.168.1.29/24"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Per esempio 192.168.1.1"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Server DNS"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Solo proxy: qui sopra l'indirizzo della rete locale (LAN) e il Gateway di "
+"default (di solito il router o l'host della LAN). Qui sotto l'indirizzo "
+"pubblico (WAN)."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Indirizzo IP pubblico (WAN) con la maschera"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Per esempio 203.0.113.10/29"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Indirizzo IPv6 con il prefisso (facoltativo)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Per esempio 2001:db8::29/64"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Gateway IPv6 (facoltativo)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Per esempio fe80::1"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "L'IPv6 serve se il DNS pubblica anche un indirizzo IPv6 (record AAAA)."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Nome del server (FQDN)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Nome di questa macchina, per esempio eduwisp.example.org"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Dominio della Scuola"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Da aprire nel browser e nelle app, per esempio scuola.example.org"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Importa i dati di esempio (istituto dimostrativo)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Dominio della Famiglia"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Per esempio famiglia.example.org"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Siti pubblicati dal proxy, uno per riga:  nome  indirizzo  porta  domini"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Per esempio:  scuola  10.0.0.19  8443  scuola.example.org"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Gli archivi dei backup stanno sul disco principale, cifrati. La ridondanza è"
+" esterna: RAID del sistema oppure backup della VM (per esempio Proxmox "
+"Backup Server)."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Come si raggiunge il server da Internet?"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Solo rete interna (prova)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Dietro un reverse proxy"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Ha un IP pubblico"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Indirizzo IP del reverse proxy"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Inoltra TLS con il protocollo PROXY alla porta 8443"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Certificato HTTPS"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Autofirmato (solo per prove: il browser avvisa, le app non si collegano)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Carica un certificato che ho gia"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Let's Encrypt - verifica HTTP (server raggiungibile da Internet sulla porta "
+"80)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Let's Encrypt - verifica DNS (anche dietro proxy/NAT, o certificato "
+"wildcard)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Certificato completo (catena, formato PEM):"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Chiave privata (formato PEM):"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Email per Let's Encrypt (avvisi di scadenza)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Provider DNS:"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Credenziali del provider, come le vuole certbot (una per riga). Esempi - "
+"rfc2136: dns_rfc2136_server, dns_rfc2136_port, dns_rfc2136_name, "
+"dns_rfc2136_secret, dns_rfc2136_algorithm; cloudflare: "
+"dns_cloudflare_api_token; route53: le variabili AWS; "
+"desec/infomaniak/google: il relativo token o file."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Rete di amministrazione"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Solo da qui si entra in SSH come root"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Porta SSH"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Apertura dei dati cifrati all'avvio (il sistema si avvia comunque da solo):"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Con il TPM di questo server"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid " (non trovato)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Con un servizio Tang nella rete interna"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "A mano, con il codice dei dati a ogni avvio"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Indirizzo del servizio Tang"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Per esempio http://192.168.1.28:7500, su una macchina della rete interna che"
+" non sia esposta a Internet"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"TPM: i dati si aprono da soli solo su questo server; protegge il disco "
+"portato via da solo, non il server intero. Su Proxmox serve «TPM State» v2.0"
+" nella VM. Se l'apertura automatica non riesce, si usa il codice: eduwisp-"
+"data, anche via SSH."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Dopo l'installazione entra dal tuo PC con ssh root@IP e la password di root "
+"che scegli nella prossima pagina. Uno script ti farà cambiare la password e "
+"mettere la tua chiave SSH, poi spegnerà l'accesso con password. Hai 24 ore; "
+"dopo si riapre solo dalla console."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Nome utente EduWISP"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Password EduWISP (almeno 12 caratteri)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Ripeti la password EduWISP"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Password di root, per il primo accesso (diversa dall'altra)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Ripeti la password di root"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Mostra le password"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Ho capito: il contenuto di questo disco verrà cancellato per sempre"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Scrivi questo codice e conservalo FUORI dal server. Apre i dati quando "
+"l'apertura automatica non funziona: se lo perdi, perdi i dati."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Una copia è in /root/EDUWISP-CREDENZIALI-….txt (chiave e credenziali), "
+"dentro la parte cifrata."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Per controllo, scrivi gli ultimi 5 caratteri"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Cancella il disco e installa"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Riavvia"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Non corrisponde: ricontrolla il codice che hai scritto."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Installazione non riuscita: "
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "  Registro: /var/log/eduwisp-installer.log"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Dove accedere, dopo il primo avvio:\n"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Apertura automatica NON collegata ("
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "). Dopo il primo accesso usa: eduwisp-data collega "
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Installazione automatica"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+#, python-brace-format
+msgid ""
+"Risposte da {origine}. Nessuna domanda: il disco qui sotto verrà cancellato."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Ultimi 5 caratteri del codice"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Annulla e continua a mano (Esc)"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+#, python-brace-format
+msgid "Inizio tra {resta} secondi"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Installazione in corso"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+#, python-brace-format
+msgid ""
+"Installazione automatica annullata. Risposte da {origine}: le password vanno"
+" scritte qui."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Installazione non riuscita"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Apertura automatica dei dati NON collegata: "
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Installazione completata: riavvio tra 10 secondi"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+#, python-brace-format
+msgid ""
+"Codice dei dati e password, cifrati per le tue chiavi SSH: /root/{nome}.age"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ", e una copia sulla chiavetta"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid " (age -d -i chiave_privata)."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Scrivi il codice dei dati e conservalo FUORI dal server"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Installazione già fatta"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+#, python-brace-format
+msgid ""
+"Questa macchina è stata installata da poco con le stesse risposte "
+"({origine}). Non la cancello di nuovo."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid ""
+"Togli la ISO dell'installatore (o la chiavetta) e riavvia: si avvia il "
+"sistema installato. Per reinstallare davvero, avvia senza la chiavetta delle"
+" risposte."
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+msgid "Spegni"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+#, python-brace-format
+msgid ", macchina «{nome}»"
+msgstr ""
+
+#: eduwisp-family-iso/eduwisp-installer/interface.py
+#, python-brace-format
+msgid ""
+"Risposte automatiche su {origine} non valide: {errore} Continua a mano."
+msgstr ""
