@@ -121,6 +121,7 @@ msgstr ""
 
 #: eduwisp_dashboard/models.py
 #: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#: eduwisp_school/models.py
 msgid "in corso"
 msgstr ""
 
@@ -2314,10 +2315,12 @@ msgid "Invia alla scuola"
 msgstr ""
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#: eduwisp_school/models.py
 msgid "classi"
 msgstr ""
 
 #: eduwisp_portal/templates/eduwisp_portal/albero/_istituto.html
+#: eduwisp_school/models.py
 msgid "studenti"
 msgstr ""
 
@@ -2743,6 +2746,545 @@ msgstr ""
 
 #: eduwisp_portal/vista.py
 msgid "Famiglia"
+msgstr ""
+
+#: eduwisp_school/admin.py
+#, python-format
+msgid "Al massimo %(n)s familiari con accesso attivo."
+msgstr ""
+
+#: eduwisp_school/admin.py
+msgid "Un solo referente per studente."
+msgstr ""
+
+#: eduwisp_school/admin.py
+msgid "dal file (DXF)"
+msgstr ""
+
+#: eduwisp_school/admin.py
+msgid "metri"
+msgstr ""
+
+#: eduwisp_school/admin.py
+msgid "centimetri"
+msgstr ""
+
+#: eduwisp_school/admin.py
+msgid "millimetri"
+msgstr ""
+
+#: eduwisp_school/admin.py
+msgid "file della planimetria"
+msgstr ""
+
+#: eduwisp_school/admin.py
+msgid ""
+"DXF (consigliato: porta la scala), DWG, PDF, PNG o JPEG. Al massimo 20 MB."
+msgstr ""
+
+#: eduwisp_school/admin.py
+msgid "larghezza reale (m)"
+msgstr ""
+
+#: eduwisp_school/admin.py
+msgid "solo per PDF e immagini: quanto è larga in metri la parte disegnata"
+msgstr ""
+
+#: eduwisp_school/admin.py
+msgid "unità del DXF"
+msgstr ""
+
+#: eduwisp_school/admin.py
+msgid "Carica la planimetria."
+msgstr ""
+
+#: eduwisp_school/admin.py
+msgid "pianta, zone e beacon"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "scuola dell'infanzia"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "scuola primaria"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "secondaria di primo grado"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "secondaria di secondo grado"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "nome"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "ordine di scuola"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "codice meccanografico"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "plesso"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "plessi"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "indirizzo"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "indirizzi"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "sezione"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "sezioni"
+msgstr ""
+
+#: eduwisp_school/models.py
+#, python-format
+msgid "Sezione %(nome)s — %(plesso)s"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "L'indirizzo deve appartenere allo stesso plesso."
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "anno scolastico"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "per esempio 2026/2027"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "inizio"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "fine"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "anni scolastici"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "La fine deve essere successiva all'inizio."
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "anno di corso"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "vuoto per la scuola dell'infanzia"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "classe"
+msgstr ""
+
+#: eduwisp_school/models.py
+#, python-format
+msgid "Sezione %(nome)s (%(anno)s)"
+msgstr ""
+
+#: eduwisp_school/models.py
+#, python-format
+msgid "Per questo ordine di scuola l'anno va da 1 a %(anni)s."
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "codice interno della scuola"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "facoltativo"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "data di nascita"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid ""
+"serve per l'età di ognuno (anche chi ripete l'anno): maggiore età e 14 anni "
+"del consenso digitale (ADR-0018)"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "accesso dei familiari consentito dallo studente"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid ""
+"scelta dello studente maggiorenne dal tablet; vuoto = non ancora scelto"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "scelta fatta il"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "studente"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "iscrizione"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "iscrizioni"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "Lo studente è già iscritto a una classe in questo anno."
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "curricolare"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "coordinatore di classe"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "sostegno"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "docente"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "vuoto = tutte le classi della sezione"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "disciplina"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "tipo"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "incarico di insegnamento"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "incarichi di insegnamento"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "La classe deve essere della sezione."
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "La classe deve essere dello stesso anno."
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "genitore"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "tutore"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "affidatario"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "persona"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "relazione"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "referente"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "riceve per primo le comunicazioni"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "accesso attivo"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "relazione verificata il"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "RF-020"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "familiare"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "familiari"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "Il referente deve avere l'accesso attivo."
+msgstr ""
+
+#: eduwisp_school/models.py
+#, python-format
+msgid "Lo studente ha già %(n)s familiari con accesso attivo."
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "per esempio «Piano terra»"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "piano"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "0 = terra, -1 = seminterrato"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "file originale"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "formato originale"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "disegno vettoriale"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "immagine"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "larghezza (m)"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "altezza (m)"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "importata il"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "planimetria"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "planimetrie"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "aula"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "bagno"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "corridoio"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "atrio"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "scale"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "palestra"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "spogliatoio"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "cortile"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "altro"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "per esempio «Bagni lato palestra»"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "poco sorvegliata"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "bagni, angoli, scale di servizio: qui servono i beacon"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "poligono"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "punti [x, y] in metri, almeno 3"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "zona"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "zone"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "Servono almeno 3 punti [x, y] in metri."
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "iBeacon"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "Eddystone-UID"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "etichetta"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "scritta anche sul beacon, per la manutenzione"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "protocollo"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "UUID o namespace"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "major"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "minor o instance"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "x (m)"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "y (m)"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "segnale a 1 m (dBm)"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "modello"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "installato il"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "cambio pila entro"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "beacon"
+msgstr ""
+
+#: eduwisp_school/models.py
+msgid "La zona deve stare sulla stessa planimetria."
+msgstr ""
+
+#: eduwisp_school/planimetrie.py
+msgid ""
+"Formato non accettato: usa DXF, DWG, PDF, PNG o JPEG (per l'SVG esporta in "
+"DXF o PDF)."
+msgstr ""
+
+#: eduwisp_school/planimetrie.py
+msgid "File troppo grande: al massimo 20 MB."
+msgstr ""
+
+#: eduwisp_school/planimetrie.py
+msgid "Indica la larghezza reale della planimetria in metri."
+msgstr ""
+
+#: eduwisp_school/planimetrie.py
+msgid "Immagine non leggibile: serve un PNG o un JPEG valido."
+msgstr ""
+
+#: eduwisp_school/planimetrie.py
+msgid ""
+"Per i DWG serve LibreDWG (dwg2dxf) sul server: in alternativa esporta la "
+"planimetria in DXF."
+msgstr ""
+
+#: eduwisp_school/planimetrie.py
+msgid "DWG non convertibile: esportalo in DXF dal programma CAD."
+msgstr ""
+
+#: eduwisp_school/planimetrie.py
+msgid "Per i PDF serve poppler-utils (pdftoppm) sul server."
+msgstr ""
+
+#: eduwisp_school/planimetrie.py
+msgid "PDF non leggibile."
+msgstr ""
+
+#: eduwisp_school/planimetrie.py
+msgid "DXF non leggibile."
+msgstr ""
+
+#: eduwisp_school/planimetrie.py
+msgid ""
+"Il DXF non dice l'unità di misura: indicala (metri, centimetri o "
+"millimetri)."
+msgstr ""
+
+#: eduwisp_school/planimetrie.py
+msgid "Il DXF è vuoto."
 msgstr ""
 
 #: eduwisp_users/admin.py
