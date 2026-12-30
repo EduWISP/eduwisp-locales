@@ -21,6 +21,11 @@ LETTERA = re.compile(r"[A-Za-zÀ-ÿ]")
 
 
 def avvolgi(t):
+    if "\n" in t:
+        # Un tag {% translate %} deve stare su una riga sola: su più righe Django non lo legge.
+        if "{%" in t:
+            return None
+        return f"{{% blocktranslate trimmed %}}{t}{{% endblocktranslate %}}"
     if '"' in t or "\\" in t:
         return None
     return f'{{% translate "{t}" %}}'
