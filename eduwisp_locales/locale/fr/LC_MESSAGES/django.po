@@ -96,6 +96,37 @@ msgid "Ricarica il certificato"
 msgstr ""
 
 #: eduwisp_dashboard/models.py
+msgid "Riavvia il server"
+msgstr ""
+
+#: eduwisp_dashboard/models.py
+msgid ""
+"Scarica e installa gli aggiornamenti dei pacchetti, come fanno ogni notte "
+"gli aggiornamenti automatici. Il server resta acceso; se serve un riavvio, "
+"lo vedrai nel riepilogo e potrai riavviarlo da qui quando la scuola è "
+"chiusa."
+msgstr ""
+
+#: eduwisp_dashboard/models.py
+msgid ""
+"Fa subito una copia dei dati sul server di backup, oltre a quella notturna. "
+"Nessun archivio viene cancellato."
+msgstr ""
+
+#: eduwisp_dashboard/models.py
+msgid ""
+"Ricarica il server web per usare il certificato appena depositato. Se la "
+"configurazione ha un errore, non ricarica niente e lo dice."
+msgstr ""
+
+#: eduwisp_dashboard/models.py
+msgid ""
+"Riavvia il server tra un minuto, per esempio dopo aggiornamenti che lo "
+"chiedono. Per qualche minuto i suoi siti non rispondono: fallo quando la "
+"scuola è chiusa. Scrivi il nome del server e il codice di verifica."
+msgstr ""
+
+#: eduwisp_dashboard/models.py
 msgid "azione"
 msgstr ""
 
@@ -233,6 +264,17 @@ msgstr ""
 
 #: eduwisp_dashboard/templates/eduwisp_dashboard/_conferma.html
 #, python-format
+msgid "Per confermare scrivi il nome del server: %(nome)s"
+msgstr ""
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_conferma.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+msgid "Codice di verifica in due passaggi"
+msgstr ""
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_conferma.html
+#, python-format
 msgid "Conferma: %(azione)s su %(nome)s"
 msgstr ""
 
@@ -309,11 +351,6 @@ msgstr ""
 #: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
 #: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
 msgid "Scrivi il nome del server:"
-msgstr ""
-
-#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
-#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
-msgid "Codice di verifica in due passaggi"
 msgstr ""
 
 #: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
@@ -694,6 +731,16 @@ msgid "Chiedi il certificato"
 msgstr ""
 
 #: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid ""
+"Avvisi ed errori di sistema delle ultime 24 ore, letti adesso dal server. La"
+" dashboard non ne tiene copia."
+msgstr ""
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid "Nessun avviso nelle ultime 24 ore."
+msgstr ""
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
 msgid "Stato mai letto."
 msgstr ""
 
@@ -862,11 +909,11 @@ msgid "Attivala adesso"
 msgstr ""
 
 #: eduwisp_dashboard/views.py
-msgid "Stato dei server letto adesso."
+msgid "il nome scritto non è quello del server"
 msgstr ""
 
 #: eduwisp_dashboard/views.py
-msgid "il nome scritto non è quello del server"
+msgid "Stato dei server letto adesso."
 msgstr ""
 
 #: eduwisp_dashboard/views.py

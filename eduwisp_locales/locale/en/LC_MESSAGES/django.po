@@ -97,6 +97,48 @@ msgid "Ricarica il certificato"
 msgstr "Reload the certificate"
 
 #: eduwisp_dashboard/models.py
+#| msgid "Reinstalla il server…"
+msgid "Riavvia il server"
+msgstr "Restart the server"
+
+#: eduwisp_dashboard/models.py
+msgid ""
+"Scarica e installa gli aggiornamenti dei pacchetti, come fanno ogni notte "
+"gli aggiornamenti automatici. Il server resta acceso; se serve un riavvio, "
+"lo vedrai nel riepilogo e potrai riavviarlo da qui quando la scuola è "
+"chiusa."
+msgstr ""
+"Downloads and installs package updates, like the automatic updates do every "
+"night. The server stays on; if a restart is needed, you will see it in the "
+"overview and can restart it from here when the school is closed."
+
+#: eduwisp_dashboard/models.py
+msgid ""
+"Fa subito una copia dei dati sul server di backup, oltre a quella notturna. "
+"Nessun archivio viene cancellato."
+msgstr ""
+"Makes a copy of the data on the backup server right now, besides the nightly"
+" one. No archive is deleted."
+
+#: eduwisp_dashboard/models.py
+msgid ""
+"Ricarica il server web per usare il certificato appena depositato. Se la "
+"configurazione ha un errore, non ricarica niente e lo dice."
+msgstr ""
+"Reloads the web server to use the certificate just delivered. If the "
+"configuration has an error, it reloads nothing and says so."
+
+#: eduwisp_dashboard/models.py
+msgid ""
+"Riavvia il server tra un minuto, per esempio dopo aggiornamenti che lo "
+"chiedono. Per qualche minuto i suoi siti non rispondono: fallo quando la "
+"scuola è chiusa. Scrivi il nome del server e il codice di verifica."
+msgstr ""
+"Restarts the server in one minute, for example after updates that require "
+"it. For a few minutes its sites do not answer: do it when the school is "
+"closed. Type the server name and the verification code."
+
+#: eduwisp_dashboard/models.py
 msgid "azione"
 msgstr "action"
 
@@ -236,6 +278,18 @@ msgstr "the restore can no longer be cancelled"
 
 #: eduwisp_dashboard/templates/eduwisp_dashboard/_conferma.html
 #, python-format
+#| msgid "Scrivi il nome del server:"
+msgid "Per confermare scrivi il nome del server: %(nome)s"
+msgstr "To confirm, type the server name: %(nome)s"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_conferma.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
+msgid "Codice di verifica in due passaggi"
+msgstr "Two-step verification code"
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_conferma.html
+#, python-format
 msgid "Conferma: %(azione)s su %(nome)s"
 msgstr "Confirm: %(azione)s on %(nome)s"
 
@@ -321,11 +375,6 @@ msgstr "Answer file from the USB stick (<code>eduwisp.json</code>)"
 #: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
 msgid "Scrivi il nome del server:"
 msgstr "Type the server name:"
-
-#: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
-#: eduwisp_dashboard/templates/eduwisp_dashboard/_ripristina.html
-msgid "Codice di verifica in due passaggi"
-msgstr "Two-step verification code"
 
 #: eduwisp_dashboard/templates/eduwisp_dashboard/_reinstalla.html
 msgid "Password della chiave di reinstallazione"
@@ -734,6 +783,19 @@ msgid "Chiedi il certificato"
 msgstr "Request the certificate"
 
 #: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+msgid ""
+"Avvisi ed errori di sistema delle ultime 24 ore, letti adesso dal server. La"
+" dashboard non ne tiene copia."
+msgstr ""
+"System warnings and errors from the last 24 hours, read from the server just"
+" now. The dashboard keeps no copy."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
+#| msgid "Nessun incarico nell'anno in corso."
+msgid "Nessun avviso nelle ultime 24 ore."
+msgstr "No warnings in the last 24 hours."
+
+#: eduwisp_dashboard/templates/eduwisp_dashboard/_server.html
 msgid "Stato mai letto."
 msgstr "Status never read."
 
@@ -904,12 +966,12 @@ msgid "Attivala adesso"
 msgstr "Turn it on now"
 
 #: eduwisp_dashboard/views.py
-msgid "Stato dei server letto adesso."
-msgstr "Server status read now."
-
-#: eduwisp_dashboard/views.py
 msgid "il nome scritto non è quello del server"
 msgstr "the name typed is not the server's name"
+
+#: eduwisp_dashboard/views.py
+msgid "Stato dei server letto adesso."
+msgstr "Server status read now."
 
 #: eduwisp_dashboard/views.py
 msgid "verifica bloccata per troppi errori"
