@@ -1719,3 +1719,147 @@ msgstr ""
 #: eduwisp-family-iso/management/eduwisp_management.py
 msgid "Verifica in due passaggi disattivata."
 msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Le due password non sono uguali."
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Almeno 12 caratteri."
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Troppi caratteri ripetuti."
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"L'operazione non ha ancora risposto. Ricarica la pagina tra poco per vedere "
+"il certificato."
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "L'operazione non ha ancora risposto. Ricarica la pagina tra poco."
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"Nome: lettere minuscole, numeri, punto, trattino; da 2 a 32 caratteri, "
+"inizia con una lettera."
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid "L'utente {nome} esiste già."
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Password del pannello (almeno 12 caratteri): "
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Ripeti: "
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"\n"
+"Apri l'app di autenticazione (per esempio Aegis, FreeOTP, Google Authenticator) e inquadra il QR:\n"
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid "Oppure inserisci a mano la chiave: {segreto}"
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Codice a 6 cifre mostrato dall'app: "
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Utente non creato."
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid "Utente {nome} creato."
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid "L'utente {nome} non esiste."
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid "Utente {nome} eliminato."
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid "Serve root."
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+#, python-brace-format
+msgid "{nome}\tcreato {quando}"
+msgstr ""
+
+#: eduwisp-family-iso/management/eduwisp_management.py
+msgid ""
+"\n"
+"Interrotto."
+msgstr ""
+
+#: eduwisp-family-iso/management/cert-worker.py
+msgid "certbot non riuscito"
+msgstr ""
+
+#: eduwisp-family-iso/management/cert-worker.py
+msgid "metodo sconosciuto"
+msgstr ""
+
+#: eduwisp-family-iso/management/cert-worker.py
+msgid "non trovo il dominio del sito in nginx"
+msgstr ""
+
+#: eduwisp-family-iso/management/cert-worker.py
+msgid "Certificato caricato e attivo."
+msgstr ""
+
+#: eduwisp-family-iso/management/cert-worker.py
+msgid "il rinnovo vale solo per Let's Encrypt"
+msgstr ""
+
+#: eduwisp-family-iso/management/cert-worker.py
+msgid "Certificato rinnovato."
+msgstr ""
+
+#: eduwisp-family-iso/management/cert-worker.py
+msgid "provider DNS sconosciuto"
+msgstr ""
+
+#: eduwisp-family-iso/management/cert-worker.py
+msgid "mancano le credenziali del provider DNS"
+msgstr ""
+
+#: eduwisp-family-iso/management/cert-worker.py
+msgid "Let's Encrypt non ha prodotto il certificato"
+msgstr ""
+
+#: eduwisp-family-iso/management/cert-worker.py
+msgid "Certificato Let's Encrypt emesso e attivo."
+msgstr ""
+
+#: eduwisp-family-iso/management/cert-worker.py
+#: eduwisp-family-iso/management/proxy-worker.py
+msgid "operazione non riuscita"
+msgstr ""
+
+#: eduwisp-family-iso/management/proxy-worker.py
+msgid "configurazione nginx non valida"
+msgstr ""
+
+#: eduwisp-family-iso/management/proxy-worker.py
+#, python-brace-format
+msgid "Fatto. {n} siti pubblicati."
+msgstr ""

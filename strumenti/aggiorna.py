@@ -40,7 +40,11 @@ MODULI = [
 
 # Installatore della ISO (non Django): un catalogo a parte, dominio «eduwisp-iso».
 ISO = ("eduwisp-family-iso", "eduwisp-installer")
-PANNELLO = ("eduwisp-family-iso", "management", "eduwisp_management.py")
+PANNELLO = (
+    ("eduwisp-family-iso", "management", "eduwisp_management.py"),
+    ("eduwisp-family-iso", "management", "cert-worker.py"),
+    ("eduwisp-family-iso", "management", "proxy-worker.py"),
+)
 DOMINIO_ISO = "eduwisp-iso"
 
 
@@ -122,9 +126,10 @@ def estrai_iso(radice):
 
     cartella = radice.joinpath(*ISO)
     sorgenti = sorted(str(p) for p in cartella.glob("*.py"))
-    pannello = radice.joinpath(*PANNELLO)
-    if pannello.exists():
-        sorgenti.append(str(pannello))
+    for parti in PANNELLO:
+        pannello = radice.joinpath(*parti)
+        if pannello.exists():
+            sorgenti.append(str(pannello))
     if not sorgenti:
         print(f"manca {cartella}: saltato")
         return
